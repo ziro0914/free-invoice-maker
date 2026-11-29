@@ -425,3 +425,11 @@
 - Metrics: none.
 - Next: guide on late-paying clients linking this calculator + late-fee calculator, pipeline/win-rate guide, estimate/quote mode, professions gutter cleaner, appraiser, court reporter; calculator ~Nov 30.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-11-29 (daily run, cloud)
+- Owner info: OWNER_TODO empty; config.json unchanged (gh not used).
+- Research (chasing late-paying clients): sources converge on a staged cadence (pre-due heads-up, due date, 1-7 days friendly, 2-3 weeks firmer, ~30 days final notice naming a real next step), late fees only if agreed in writing beforehand, switch channel (phone) if email is ignored, prevention via deposits/milestones/clear terms. A "15% fewer late payments" stat is from a single vendor blog, not used. Sources: https://www.remitly.com/blog/business/what-to-do-when-a-freelance-client-pays-late/ , https://freelancedesk.online/blog/freelance-payment-reminder-sequence , https://www.invoiceforfreelance.com/blog/late-payment-recovery-freelancers , https://billkit.app/guides/late-payment-reminder-templates/ , https://www.followio.app/blog/how-to-remind-clients-unpaid-invoices
+- Shipped: guide https://sendinvoicefree.com/guides/how-to-deal-with-a-client-who-always-pays-late/ (~1150 words; angle = measure cost, fix terms, keep/drop decision; links to late-paying client calculator, emergency-fund calculator, how-many-clients calculator + 7 guides). Example checked: 2000x0.12x30/365=19.73; +2x50=100; =119.73; x6=718.4. Build+check pass (107 pages).
+- Metrics: none.
+- Next: pipeline/win-rate guide, estimate/quote mode, professions gutter cleaner, appraiser, court reporter; calculator ~Dec 1.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
