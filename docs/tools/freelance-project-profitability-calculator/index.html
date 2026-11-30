@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Project Profitability Calculator: Was It Worth It? | Free</title>
+<meta name="description" content="Free project profit calculator for freelancers: enter what you were paid, all hours worked including calls and revisions, your target rate and expenses to see your real hourly pay and true profit.">
+<link rel="canonical" href="https://sendinvoicefree.com/tools/freelance-project-profitability-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Freelance Project Profitability Calculator: Was It Worth It? | Free">
+<meta property="og:description" content="Free project profit calculator for freelancers: enter what you were paid, all hours worked including calls and revisions, your target rate and expenses to see your real hourly pay and true profit.">
+<meta property="og:url" content="https://sendinvoicefree.com/tools/freelance-project-profitability-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="google-site-verification" content="3If-J_jyE53T0GJQzYqkmcp2Di-C6HBnpSSMbsbkgFY">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M9 8h14M9 14h14M9 20h9' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css?v=2026-11-30">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate whether a freelance project was profitable?","acceptedAnswer":{"@type":"Answer","text":"Subtract direct expenses from the fee, divide by every hour you spent to get your real hourly pay, then compare it with the rate you aim for. For example, a 1,500 fee with 100 of expenses leaves 1,400; over 50 hours that is 28 an hour. At a 40 target the time is worth 2,000, so the project is 600 short, and you would have needed a fee of 2,100."}},{"@type":"Question","name":"Which hours should I count?","acceptedAnswer":{"@type":"Answer","text":"Count everything the project took: calls, emails, revisions, invoicing and admin, not only the hours you could bill. Unbilled time is the usual reason a project that looked fine on paper pays less than expected. The 40 target rate here is a placeholder; use your own. This ignores tax and overhead, so treat it as a rough check rather than accounting or financial advice."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCQQKEBJ2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MQCQQKEBJ2');</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/">Free<b>Invoice</b>Maker</a>
+  <nav><a href="/invoice-templates/">Templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a></nav>
+</div></header>
+<main><section class="wrap hero"><h1>Freelance Project Profitability Calculator</h1><p>Was that project actually worth it? Enter what the client paid, every hour you spent (calls, revisions and admin too), the hourly rate you aim for and any direct expenses, and see your real hourly pay, your true profit after paying yourself and the fee you would have needed. Free, no sign-up.</p></section>
+<section class="wrap tool" style="margin:18px auto 40px">
+<form class="card" id="calc" onsubmit="return false"><fieldset><legend>Your numbers</legend><div class="grid2"><label>Project fee you were paid<input data-k="rev" type="number" inputmode="decimal" min="0" step="50" value="1500"></label><label>Total hours you spent (include calls, revisions, admin)<input data-k="hrs" type="number" inputmode="decimal" min="0" step="1" value="50"></label><label>Your target hourly rate<input data-k="rate" type="number" inputmode="decimal" min="0" step="1" value="40"></label><label>Direct expenses (stock, software, contractors)<input data-k="exp" type="number" inputmode="decimal" min="0" step="10" value="100"></label></div></fieldset></form>
+<div class="card" id="out" aria-live="polite"></div>
+</section>
+<article class="wrap content">
+<aside class="partner product"><strong>Price jobs with your real numbers</strong> The Freelance Rate &amp; Pricing Calculator spreadsheet adds a project quote builder, side-by-side scenarios and a raise-your-rates simulator. Excel + Google Sheets. <a href="https://ziroflux4.gumroad.com/l/rate-calculator" rel="noopener" target="_blank">Get it ($7) →</a></aside>
+<h2>How do I calculate whether a freelance project was profitable?</h2><p>Subtract direct expenses from the fee, divide by every hour you spent to get your real hourly pay, then compare it with the rate you aim for. For example, a 1,500 fee with 100 of expenses leaves 1,400; over 50 hours that is 28 an hour. At a 40 target the time is worth 2,000, so the project is 600 short, and you would have needed a fee of 2,100.</p><h2>Which hours should I count?</h2><p>Count everything the project took: calls, emails, revisions, invoicing and admin, not only the hours you could bill. Unbilled time is the usual reason a project that looked fine on paper pays less than expected. The 40 target rate here is a placeholder; use your own. This ignores tax and overhead, so treat it as a rough check rather than accounting or financial advice.</p>
+<p class="small">Estimates only. Not tax, legal or financial advice. <a href="/tools/">More free tools</a></p>
+</article>
+<script>
+(function(){
+function m(x){return (x<0?'-':'')+'$'+Math.abs(x).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function calc(v){var earn=v.rev-v.exp,eff=v.hrs>0?earn/v.hrs:0,tv=v.hrs*v.rate,tp=earn-tv,mg=v.rev>0?tp/v.rev*100:0,be=tv+v.exp;
+return [['Left after expenses',m(earn)],['Your real hourly pay',m(eff),1],['Time valued at your target rate',m(tv)],[tp>=0?'True profit after paying yourself':'Shortfall against your target rate',m(Math.abs(tp)),1],['True margin on the fee',mg.toFixed(2)+'%'],['Fee you needed to hit your target',m(be)]];}
+function run(){var v={};document.querySelectorAll('#calc [data-k]').forEach(function(e){v[e.dataset.k]=parseFloat(e.value)||0});
+ document.getElementById('out').innerHTML='<h2 style="margin-top:0">Result</h2><table style="width:100%">'+calc(v).map(function(r){
+  return '<tr><td>'+(r[2]?'<b>'+r[0]+'</b>':r[0])+'</td><td style="text-align:right'+(r[2]?';font-size:1.3em':'')+'">'+(r[2]?'<b>'+r[1]+'</b>':r[1])+'</td></tr>'}).join('')+'</table>';}
+document.getElementById('calc').addEventListener('input',run);run();
+})();
+</script></main>
+<footer class="site"><div class="wrap">
+  <p><a href="/">Invoice generator</a><a href="/invoice-templates/">Invoice templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a><a href="/about/">About</a><a href="/privacy/">Privacy</a></p>
+  <p>© 2026 Free Invoice Maker. Free forever, no sign-up. Your data stays in your browser. Not tax or legal advice.</p>
+</div></footer>
+
+</body>
+</html>

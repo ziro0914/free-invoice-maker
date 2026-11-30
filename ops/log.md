@@ -433,3 +433,11 @@
 - Metrics: none.
 - Next: pipeline/win-rate guide, estimate/quote mode, professions gutter cleaner, appraiser, court reporter; calculator ~Dec 1.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-11-30 (daily run, cloud)
+- Owner info: OWNER_TODO empty; config.json unchanged (gh not used).
+- Research (project profitability): free calculators converge on net profit = fee - (actual hours x target rate) - direct expenses; unbilled time (calls, revisions, admin) is what drags real hourly pay down; sources disagree on whether to subtract tax, and one tool's "35-50% healthy margin" is a single-vendor rule of thumb, not used. Quarterly-tax search: sources disagree on due dates and methods (safe harbor vs annualized), so no tax figures used. Sources: https://predictableincome.io/calculators/freelance-income-calculators/project-profitability , https://www.webtoolshq.com/blog/was-your-last-project-actually-profitable , https://www.memtime.com/project-profit-calculator , https://ceocult.com/articles/how-to-pay-quarterly-taxes , https://www.tallyassistant.com/blog/quarterly-estimated-taxes-freelancers-2026
+- Shipped: calculator https://sendinvoicefree.com/tools/freelance-project-profitability-calculator/ (cta -> rate-calculator $7, existing wording). Hand check: 1500-100=1400; 1400/50=28/h; 50x40=2000; true profit 1400-2000=-600; margin -40%; fee needed 2100. Build+check pass (108 pages).
+- Metrics: none.
+- Next: project-profitability guide (post-mortem checklist), pipeline/win-rate guide, estimate/quote mode, professions gutter cleaner, appraiser, court reporter.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

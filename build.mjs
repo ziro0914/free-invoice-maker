@@ -549,6 +549,18 @@ return [['Financing cost of the delay',m(fin)],['Value of your chasing time',m(c
     faq: [['How do I calculate what a late-paying client costs me?', 'Add two things: the financing cost of waiting (invoice amount x your yearly cost of money x days late / 365) and the value of the time you spend chasing (hours x your hourly rate). For example, 2,000 at 12% for 30 days is about 19.73, plus 2 hours at 50 is 100, so about 119.73 per late invoice, or about 718.36 a year at 6 late invoices.'],
       ['Is it worth charging late fees or asking for a deposit?', 'If slow payers cost you around 6% of each invoice in this example, shorter terms, a deposit or a late fee can be easier to justify. The 12% cost of money and the 2 hours of chasing are placeholders, not benchmarks; use your own figures. Late fees and interest are governed by local rules and your contract, so check them before you add one.']],
   },
+  {
+    slug: 'freelance-project-profitability-calculator', name: 'Freelance project profitability calculator',
+    title: 'Freelance Project Profitability Calculator: Was It Worth It? | Free',
+    description: 'Free project profit calculator for freelancers: enter what you were paid, all hours worked including calls and revisions, your target rate and expenses to see your real hourly pay and true profit.',
+    h1: 'Freelance Project Profitability Calculator', intro: 'Was that project actually worth it? Enter what the client paid, every hour you spent (calls, revisions and admin too), the hourly rate you aim for and any direct expenses, and see your real hourly pay, your true profit after paying yourself and the fee you would have needed.',
+    fields: [['rev', 'Project fee you were paid', 1500, '50'], ['hrs', 'Total hours you spent (include calls, revisions, admin)', 50, '1'], ['rate', 'Your target hourly rate', 40, '1'], ['exp', 'Direct expenses (stock, software, contractors)', 100, '10']],
+    compute: `var earn=v.rev-v.exp,eff=v.hrs>0?earn/v.hrs:0,tv=v.hrs*v.rate,tp=earn-tv,mg=v.rev>0?tp/v.rev*100:0,be=tv+v.exp;
+return [['Left after expenses',m(earn)],['Your real hourly pay',m(eff),1],['Time valued at your target rate',m(tv)],[tp>=0?'True profit after paying yourself':'Shortfall against your target rate',m(Math.abs(tp)),1],['True margin on the fee',mg.toFixed(2)+'%'],['Fee you needed to hit your target',m(be)]];`,
+    cta: ['Price jobs with your real numbers', 'The Freelance Rate & Pricing Calculator spreadsheet adds a project quote builder, side-by-side scenarios and a raise-your-rates simulator. Excel + Google Sheets.', 'Get it ($7)', 'https://ziroflux4.gumroad.com/l/rate-calculator'],
+    faq: [['How do I calculate whether a freelance project was profitable?', 'Subtract direct expenses from the fee, divide by every hour you spent to get your real hourly pay, then compare it with the rate you aim for. For example, a 1,500 fee with 100 of expenses leaves 1,400; over 50 hours that is 28 an hour. At a 40 target the time is worth 2,000, so the project is 600 short, and you would have needed a fee of 2,100.'],
+      ['Which hours should I count?', 'Count everything the project took: calls, emails, revisions, invoicing and admin, not only the hours you could bill. Unbilled time is the usual reason a project that looked fine on paper pays less than expected. The 40 target rate here is a placeholder; use your own. This ignores tax and overhead, so treat it as a rough check rather than accounting or financial advice.']],
+  },
 ];
 
 function buildCalcs() {
