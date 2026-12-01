@@ -3247,5 +3247,117 @@
       }
     ],
     "payment_terms": "Due within 14 days, or netted from sale proceeds per the consignment agreement."
+  },
+  {
+    "slug": "gutter-cleaner",
+    "name": "Gutter Cleaner",
+    "plural": "Gutter Cleaners",
+    "keyword": "gutter cleaning invoice template",
+    "title": "Free Gutter Cleaning Invoice Template | Free Invoice Maker",
+    "description": "Gutter cleaning invoice template with cleaning by linear foot, downspout flushing, debris haul-away and repairs as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Gutter cleaning invoice template with cleaning by linear foot, downspout flushing, debris haul-away and repairs as separate lines. Customize it, export a free PDF, no account needed.",
+      "Gutter cleaners usually price per property or per linear foot. Put the property address and service date on the invoice, and list repairs and guard work separately from the routine cleaning so the customer sees exactly what was done."
+    ],
+    "items": [
+      {
+        "desc": "Gutter cleaning, ground-level reach (linear feet)",
+        "qty": 180,
+        "rate": 1.5
+      },
+      {
+        "desc": "Downspout flush and clear (per downspout)",
+        "qty": 6,
+        "rate": 8
+      },
+      {
+        "desc": "Debris bagging and haul-away",
+        "qty": 1,
+        "rate": 25
+      },
+      {
+        "desc": "Minor repair: re-seal corner joint and re-hang section",
+        "qty": 1,
+        "rate": 45
+      }
+    ],
+    "tips": [
+      "Put the property address and service date on every invoice.",
+      "Bill cleaning, downspouts, haul-away and repairs as separate lines.",
+      "State what is excluded, such as guard installation or major repairs, so there are no surprises.",
+      "Add your license and insurance details if your area requires or customers ask for them.",
+      "For second-story or hard-access work, use a separate labeled line."
+    ],
+    "faq": [
+      {
+        "q": "Should I price gutter cleaning per foot or per house?",
+        "a": "Both are common. Per linear foot scales with the job; a flat price per property is simpler for repeat customers. Pick one and show it clearly on the invoice."
+      },
+      {
+        "q": "How do I invoice repairs found during a cleaning?",
+        "a": "List repairs as their own lines, ideally after the customer has agreed to them, rather than folding them into the cleaning price."
+      },
+      {
+        "q": "Do I charge sales tax on gutter cleaning?",
+        "a": "It depends on your location and whether the service is taxable there, so check local rules."
+      }
+    ],
+    "payment_terms": "Due on completion, or within 7 days."
+  },
+  {
+    "slug": "appraiser",
+    "name": "Appraiser",
+    "plural": "Appraisers",
+    "keyword": "appraiser invoice template",
+    "title": "Free Appraiser Invoice Template | Free Invoice Maker",
+    "description": "Appraiser invoice template with appraisal fee, travel, rush service and report delivery as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Appraiser invoice template with appraisal fee, travel, rush service and report delivery as separate lines. Customize it, export a free PDF, no account needed.",
+      "Tie each fee to the type and scope of the assignment (for example a full-interior versus an exterior-only report) and reference the property address and file number so the client can match the invoice to the report."
+    ],
+    "items": [
+      {
+        "desc": "Appraisal report, full interior inspection",
+        "qty": 1,
+        "rate": 550
+      },
+      {
+        "desc": "Travel mileage beyond 30 miles (miles)",
+        "qty": 24,
+        "rate": 0.7
+      },
+      {
+        "desc": "Rush turnaround (3 business days)",
+        "qty": 1,
+        "rate": 75
+      },
+      {
+        "desc": "Additional comparable research (hours)",
+        "qty": 2,
+        "rate": 60
+      }
+    ],
+    "tips": [
+      "Reference the property address, client file number and effective date of the appraisal.",
+      "Name the assignment type and scope so the fee matches the work.",
+      "List travel, rush and extra research as their own lines.",
+      "Agree fees in writing before starting, and follow any rules that apply to you on getting paid.",
+      "Add your license or certification number if required in your area."
+    ],
+    "faq": [
+      {
+        "q": "What should an appraisal invoice include?",
+        "a": "The property address, file or order number, assignment type, fee, any extras such as travel or rush service, the total, and payment terms."
+      },
+      {
+        "q": "Should I bill a rush fee?",
+        "a": "Only if agreed in advance. Show it as a separate labeled line."
+      },
+      {
+        "q": "Are there rules about when an appraiser can be paid?",
+        "a": "Rules differ by country, state and assignment type, and the fee must not depend on the outcome of the report. Check your local rules and licensing body."
+      }
+    ],
+    "payment_terms": "Due within 14 days of report delivery, or per your engagement agreement."
   }
 ]

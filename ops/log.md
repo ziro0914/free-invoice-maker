@@ -441,3 +441,11 @@
 - Metrics: none.
 - Next: project-profitability guide (post-mortem checklist), pipeline/win-rate guide, estimate/quote mode, professions gutter cleaner, appraiser, court reporter.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-01 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 still open, only comment = domain decision (already applied); config.json unchanged.
+- Research (gutter cleaner / appraiser invoices): gutter: one row per service (cleaning per linear ft or per property, downspout clearing, haul-away, repairs separate), property address + service date, state exclusions (guards, major repairs); appraiser: fee tied to assignment type/scope, travel, rush and report delivery as separate lines, file number + property address. Template-vendor sources only, quoted prices not used as claims. Sources: https://www.servicetitan.com/templates/gutter-services/invoice , https://invoicequick.com/invoice-templates/gutter-cleaning-invoice-template , https://www.waffleinvoice.com/blog/how-to-invoice-as-a-gutter-cleaner , https://invoicequick.com/invoice-templates/real-estate-appraiser-invoice-template , https://invoiceblitz.com/property-appraiser-invoice-example
+- Shipped: professions https://sendinvoicefree.com/invoice-template/gutter-cleaner/ and https://sendinvoicefree.com/invoice-template/appraiser/. Sample math: gutter 180x1.5=270+6x8=48+25+45=388; appraiser 550+24x0.7=16.8+75+2x60=120=761.80. Build+check pass (110 pages).
+- Metrics: none.
+- Next: project post-mortem guide, pipeline/win-rate guide, estimate/quote mode, profession court reporter; calculator ~Dec 2-3.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
