@@ -449,3 +449,11 @@
 - Metrics: none.
 - Next: project post-mortem guide, pipeline/win-rate guide, estimate/quote mode, profession court reporter; calculator ~Dec 2-3.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-02 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 still open, no new owner info; config.json unchanged.
+- Research (project post-mortems for freelancers): sources agree on comparing original scope/"definition of done" with outcome, estimated vs actual hours, causes of overruns (scope creep, revisions, slow feedback, untracked admin), confirming final payment and written acceptance, and archiving records. Team post-mortem frameworks (Asana, Shopify) need adapting to solo work; several sources are tool vendors, so no stats used. Sources: https://minuteshark.com/how-to-audit-a-project-after-its-done-a-freelancer-post-mortem-guide/ , https://asana.com/resources/project-post-mortem-tips , https://www.shopify.com/partners/blog/9-tips-for-getting-the-most-out-of-post-mortem-meetings , https://solidgigs.com/blog/client-offboarding/ , https://clowd.host/blogs/client-handoff-checklist-freelancers/ , https://en.wikipedia.org/wiki/Postmortem_documentation
+- Shipped: guide https://sendinvoicefree.com/guides/freelance-project-post-mortem-checklist/ (~1000 words; links profitability, effective-rate, scope-creep, tax set-aside calculators + 5 guides). Example checked: (1500-100)/50=28/h; 50x40=2000; profit 1500-100-2000=-600 (-40%); fee needed 2100. Build+check pass (111 pages).
+- Metrics: none.
+- Next: pipeline/win-rate guide, estimate/quote mode, profession court reporter; calculator ~Dec 3-4.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

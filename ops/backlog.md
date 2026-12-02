@@ -58,3 +58,4 @@
 - (2026-11-29) Done: late-paying clients guide. Ideas: pipeline guide; estimate/quote mode; professions gutter cleaner, appraiser, court reporter; calculator ~Dec 1.
 - (2026-11-30) Done: project profitability calculator. Ideas: project post-mortem guide linking it; pipeline guide; estimate/quote mode; professions gutter cleaner, appraiser, court reporter; calculator ~Dec 2.
 - (2026-12-01) Done: professions gutter-cleaner, appraiser. Ideas: project post-mortem guide; pipeline guide; estimate/quote mode; profession court reporter; calculator ~Dec 3.
+- (2026-12-02) Done: project post-mortem guide. Ideas: pipeline/win-rate guide; estimate/quote mode; profession court reporter; calculator ~Dec 3-4.
