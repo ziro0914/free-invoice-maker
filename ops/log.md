@@ -457,3 +457,11 @@
 - Metrics: none.
 - Next: pipeline/win-rate guide, estimate/quote mode, profession court reporter; calculator ~Dec 3-4.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-03 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (hourly-to-annual conversion for freelancers): sources agree standard tools use 2,080 hours (40 x 52), which overstates freelance capacity; billable hours are often cited as roughly 1,000-1,500/year, but these are vendor estimates, so only used as placeholders; unpaid time off should reduce weeks, and gross billings are not take-home (tax separate). Sources: https://everhour.com/calculators/hourly-to-annual-calculator , https://www.getharvest.com/calculators/convert-hourly-to-salary , https://clockify.me/hourly-rate-calculator , https://mentorcruise.com/freelance-rate-calculator/ , https://www.upwork.com/resources/how-to-set-your-freelance-rate , https://financer.com/calculator/hourly-to-salary
+- Shipped: calculator https://sendinvoicefree.com/tools/hourly-to-annual-income-calculator/ (cta -> rate-calculator $7, existing wording). Hand check: 50 x 25 x (52-6=46) = 57,500; 50x2080=104,000; gap 46,500; 57,500-4,000=53,500; x0.75=40,125; /12=3,343.75. Build+check pass (112 pages).
+- Metrics: none.
+- Next: pipeline/win-rate guide, hourly-to-annual guide, estimate/quote mode, profession court reporter.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

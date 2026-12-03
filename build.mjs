@@ -561,6 +561,18 @@ return [['Left after expenses',m(earn)],['Your real hourly pay',m(eff),1],['Time
     faq: [['How do I calculate whether a freelance project was profitable?', 'Subtract direct expenses from the fee, divide by every hour you spent to get your real hourly pay, then compare it with the rate you aim for. For example, a 1,500 fee with 100 of expenses leaves 1,400; over 50 hours that is 28 an hour. At a 40 target the time is worth 2,000, so the project is 600 short, and you would have needed a fee of 2,100.'],
       ['Which hours should I count?', 'Count everything the project took: calls, emails, revisions, invoicing and admin, not only the hours you could bill. Unbilled time is the usual reason a project that looked fine on paper pays less than expected. The 40 target rate here is a placeholder; use your own. This ignores tax and overhead, so treat it as a rough check rather than accounting or financial advice.']],
   },
+  {
+    slug: 'hourly-to-annual-income-calculator', name: 'Freelance hourly to annual income calculator',
+    title: 'Hourly to Annual Income Calculator for Freelancers | Free',
+    description: 'Free hourly rate to yearly income calculator for freelancers. Enter your rate, billable hours per week and weeks off to see yearly billings, estimated take-home and how far it is from a 2,080-hour job.',
+    h1: 'Freelance Hourly to Annual Income Calculator', intro: 'Most hourly-to-salary tools assume 2,080 paid hours a year. Freelancers rarely bill that much. Enter your rate, the hours you actually bill each week, your weeks off, costs and a tax placeholder to see a more realistic yearly income.',
+    fields: [['rate', 'Your hourly rate', 50, '1'], ['hrs', 'Billable hours per week (not total hours worked)', 25, '1'], ['off', 'Weeks off per year (holiday, sick, gaps between clients)', 6, '1'], ['costs', 'Business costs per year', 4000, '100'], ['tax', 'Tax rate % (placeholder, check your own)', 25, '1']],
+    compute: `var wk=Math.max(0,52-v.off),bh=wk*v.hrs,gross=bh*v.rate,naive=v.rate*2080,net=gross-v.costs,tk=net*(1-v.tax/100);
+return [['Billable hours per year',bh.toFixed(0)],['Yearly billings',m(gross),1],['If you billed 2,080 hours instead',m(naive)],['Gap versus a 2,080-hour baseline',m(naive-gross)],['Left after business costs',m(net)],['Estimated take-home after tax',m(tk),1],['Estimated take-home per month',m(tk/12)]];`,
+    cta: ['Check your rate against real projects', 'The Freelance Rate & Pricing Calculator spreadsheet adds a project quote builder, side-by-side scenarios and a raise-your-rates simulator. Excel + Google Sheets.', 'Get it ($7)', 'https://ziroflux4.gumroad.com/l/rate-calculator'],
+    faq: [['How do I convert an hourly rate to a yearly income as a freelancer?', 'Multiply your rate by the billable hours you expect per week and by the weeks you actually work. For example, 50 per hour x 25 billable hours x 46 weeks (52 minus 6 weeks off) = 57,500 in yearly billings. Subtract business costs and set money aside for tax to estimate take-home pay.'],
+      ['Why not just use 2,080 hours?', 'Two thousand and eighty is 40 hours x 52 weeks, the usual paid-employee baseline. A freelancer also spends time on sales, admin, invoicing and gaps between projects, so billable hours are often well below that. At 50 per hour, 2,080 hours would be 104,000, versus 57,500 in the example above. The 25 hours, 6 weeks off and 25% tax are placeholders, not benchmarks; track your own numbers and check local tax rules. This is a rough estimate, not tax or financial advice.']],
+  },
 ];
 
 function buildCalcs() {
