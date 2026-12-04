@@ -465,3 +465,11 @@
 - Metrics: none.
 - Next: pipeline/win-rate guide, hourly-to-annual guide, estimate/quote mode, profession court reporter.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-04 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open, no new owner info; config.json unchanged.
+- Research (billable hours / working weeks): guides cluster at ~20-30 billable hours/week sustainable, ~46-50 working weeks after vacation/holidays/sick days, 60-70% utilization as a rule of thumb; all vendor estimates, used only as hedged benchmarks. Sources: https://solohourly.com/guides/how-many-billable-hours-per-week-is-realistic , https://freelancefigures.com/guides/how-many-billable-hours-in-a-year/ , https://freelanceratecalculator.net/blog/billable-hours-guide/ , https://solidgigs.com/blog/how-to-take-time-off-as-a-freelancer/ , https://www.timetackle.com/how-many-work-weeks-in-a-year/
+- Shipped: guide https://sendinvoicefree.com/guides/hourly-rate-to-annual-income-freelancer/ (~920 words; links hourly-to-annual, effective-rate, tax set-aside, hourly-rate calculators + 5 guides). Example checked: 25x46=1150; x50=57,500 vs 104,000 (gap 46,500); 57,500-4,000=53,500 x0.75=40,125 (~3,344/mo); 69,000/1,150=60/h. Build+check pass (113 pages).
+- Metrics: none.
+- Next: pipeline/win-rate guide, estimate/quote mode, profession court reporter, locksmith/tailor; calculator ~Dec 6-7.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

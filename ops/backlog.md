@@ -60,3 +60,4 @@
 - (2026-12-01) Done: professions gutter-cleaner, appraiser. Ideas: project post-mortem guide; pipeline guide; estimate/quote mode; profession court reporter; calculator ~Dec 3.
 - (2026-12-02) Done: project post-mortem guide. Ideas: pipeline/win-rate guide; estimate/quote mode; profession court reporter; calculator ~Dec 3-4.
 - (2026-12-03) Done: hourly-to-annual income calculator. Ideas: guide 'why 2,080 hours overstates freelance income' linking it; pipeline guide; estimate/quote mode; profession court reporter; calculator ~Dec 6.
+- (2026-12-04) Done: hourly-to-annual guide. Ideas: pipeline/win-rate guide; estimate/quote mode; professions court reporter, locksmith, tailor; calculator ~Dec 6-7.
