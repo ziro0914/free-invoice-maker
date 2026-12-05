@@ -473,3 +473,11 @@
 - Metrics: none.
 - Next: pipeline/win-rate guide, estimate/quote mode, profession court reporter, locksmith/tailor; calculator ~Dec 6-7.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-05 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (proposal win rate / cost of pitching): sources agree win rate = wins / proposals sent and proposals per win = 1/win rate; benchmarks are mostly Upwork-specific vendor figures (e.g. 5-15%, 10-20% claims, Proposify ~20% general sales) and unverified, so not used as claims; our calculator uses placeholder inputs only. Sources: https://www.jobbers.io/the-freelance-proposal-win-rate-calculator-measure-improve-your-success-in-2026/ , https://earnifyhub.com/calculators/proposal-win-rate-value-calculator , https://aiproposer.com/tools/win-rate-calculator , https://www.vortenza.com/tools/upwork-proposal-calculator , https://www.plutio.com/freelancer-magazine/freelance-proposals
+- Shipped: calculator https://sendinvoicefree.com/tools/proposal-win-rate-cost-per-win-calculator/ (cta -> client-tracker $12, existing wording). Hand check: 1.5x40+1=61 per proposal; x20=1,220; /3 wins=406.67; win rate 15%; revenue 3x2500=7,500; pitching share 16.27%; break-even 61/2500=2.44%. Build+check pass (114 pages).
+- Metrics: none.
+- Next: proposal win-rate guide linking it, estimate/quote mode, profession court reporter.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal Win Rate &amp; Cost Per Win Calculator for Freelancers | Free</title>
+<meta name="description" content="Free freelance proposal calculator. Enter proposals sent, projects won, time per proposal, your rate and average fee to see your win rate, cost per client won and break-even win rate.">
+<link rel="canonical" href="https://sendinvoicefree.com/tools/proposal-win-rate-cost-per-win-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Proposal Win Rate &amp; Cost Per Win Calculator for Freelancers | Free">
+<meta property="og:description" content="Free freelance proposal calculator. Enter proposals sent, projects won, time per proposal, your rate and average fee to see your win rate, cost per client won and break-even win rate.">
+<meta property="og:url" content="https://sendinvoicefree.com/tools/proposal-win-rate-cost-per-win-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="google-site-verification" content="3If-J_jyE53T0GJQzYqkmcp2Di-C6HBnpSSMbsbkgFY">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M9 8h14M9 14h14M9 20h9' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-05">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my freelance proposal win rate?","acceptedAnswer":{"@type":"Answer","text":"Divide the projects you won by the proposals you sent. For example, 3 wins from 20 proposals is a 15% win rate, or about 6.7 proposals per client. Use a long enough window (a few months) so one lucky or unlucky week does not distort it, and count only proposals you actually sent."}},{"@type":"Question","name":"What does a client cost me to win?","acceptedAnswer":{"@type":"Answer","text":"Add up the time and direct costs of every proposal, then divide by the wins. With 1.5 hours at 40 per hour plus 1 of direct cost, one proposal costs 61; 20 proposals cost 1,220, so each of the 3 wins cost about 406.67. Your break-even win rate is the cost of one proposal divided by the average fee: 61 / 2,500 = 2.44%. The inputs are placeholders, not benchmarks; typical win rates vary widely by niche and lead source. This is a rough estimate, not financial advice."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCQQKEBJ2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MQCQQKEBJ2');</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/">Free<b>Invoice</b>Maker</a>
+  <nav><a href="/invoice-templates/">Templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a></nav>
+</div></header>
+<main><section class="wrap hero"><h1>Proposal Win Rate and Cost Per Win Calculator</h1><p>Pitching is unpaid work. Enter how many proposals you sent, how many you won, the time each one takes and what a project pays to see your win rate, what each new client costs you and the win rate you need to break even. Free, no sign-up.</p></section>
+<section class="wrap tool" style="margin:18px auto 40px">
+<form class="card" id="calc" onsubmit="return false"><fieldset><legend>Your numbers</legend><div class="grid2"><label>Proposals sent<input data-k="sent" type="number" inputmode="decimal" min="0" step="1" value="20"></label><label>Projects won from them<input data-k="won" type="number" inputmode="decimal" min="0" step="1" value="3"></label><label>Hours spent per proposal (writing, calls, follow-up)<input data-k="hrs" type="number" inputmode="decimal" min="0" step="0.25" value="1.5"></label><label>Your hourly rate (value of your time)<input data-k="rate" type="number" inputmode="decimal" min="0" step="1" value="40"></label><label>Direct cost per proposal (platform credits, ads, tools)<input data-k="cost" type="number" inputmode="decimal" min="0" step="0.5" value="1"></label><label>Average fee per project won<input data-k="fee" type="number" inputmode="decimal" min="0" step="100" value="2500"></label></div></fieldset></form>
+<div class="card" id="out" aria-live="polite"></div>
+</section>
+<article class="wrap content">
+<aside class="partner product"><strong>Keep your lead pipeline and clients organized</strong> The Freelance Client Tracker &amp; Onboarding System spreadsheet has a lead pipeline with follow-up reminders, a 9-step onboarding checklist and project deadlines. Excel + Google Sheets. <a href="https://ziroflux4.gumroad.com/l/client-tracker" rel="noopener" target="_blank">Get it ($12) →</a></aside>
+<h2>How do I calculate my freelance proposal win rate?</h2><p>Divide the projects you won by the proposals you sent. For example, 3 wins from 20 proposals is a 15% win rate, or about 6.7 proposals per client. Use a long enough window (a few months) so one lucky or unlucky week does not distort it, and count only proposals you actually sent.</p><h2>What does a client cost me to win?</h2><p>Add up the time and direct costs of every proposal, then divide by the wins. With 1.5 hours at 40 per hour plus 1 of direct cost, one proposal costs 61; 20 proposals cost 1,220, so each of the 3 wins cost about 406.67. Your break-even win rate is the cost of one proposal divided by the average fee: 61 / 2,500 = 2.44%. The inputs are placeholders, not benchmarks; typical win rates vary widely by niche and lead source. This is a rough estimate, not financial advice.</p>
+<p class="small">Estimates only. Not tax, legal or financial advice. <a href="/tools/">More free tools</a></p>
+</article>
+<script>
+(function(){
+function m(x){return (x<0?'-':'')+'$'+Math.abs(x).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function calc(v){var pc=v.hrs*v.rate+v.cost,total=v.sent*pc,wr=v.sent>0?v.won/v.sent*100:0,cpw=v.won>0?total/v.won:0,rev=v.won*v.fee,be=v.fee>0?pc/v.fee*100:0;
+return [['Win rate',wr.toFixed(1)+'%',1],['Proposals per win',v.won>0?(v.sent/v.won).toFixed(1):'n/a'],['Cost of one proposal (time + direct)',m(pc)],['Total spent on proposals',m(total)],['Cost per client won',v.won>0?m(cpw):'n/a',1],['Revenue from wins',m(rev)],['Pitching cost as share of revenue',rev>0?(total/rev*100).toFixed(1)+'%':'n/a'],['Break-even win rate',be.toFixed(2)+'%']];}
+function run(){var v={};document.querySelectorAll('#calc [data-k]').forEach(function(e){v[e.dataset.k]=parseFloat(e.value)||0});
+ document.getElementById('out').innerHTML='<h2 style="margin-top:0">Result</h2><table style="width:100%">'+calc(v).map(function(r){
+  return '<tr><td>'+(r[2]?'<b>'+r[0]+'</b>':r[0])+'</td><td style="text-align:right'+(r[2]?';font-size:1.3em':'')+'">'+(r[2]?'<b>'+r[1]+'</b>':r[1])+'</td></tr>'}).join('')+'</table>';}
+document.getElementById('calc').addEventListener('input',run);run();
+})();
+</script></main>
+<footer class="site"><div class="wrap">
+  <p><a href="/">Invoice generator</a><a href="/invoice-templates/">Invoice templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a><a href="/about/">About</a><a href="/privacy/">Privacy</a></p>
+  <p>© 2026 Free Invoice Maker. Free forever, no sign-up. Your data stays in your browser. Not tax or legal advice.</p>
+</div></footer>
+
+</body>
+</html>
