@@ -481,3 +481,11 @@
 - Metrics: none.
 - Next: proposal win-rate guide linking it, estimate/quote mode, profession court reporter.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-06 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (proposal win-rate improvement): sources agree on selectivity, personalized opening about the client's problem, short proposals with one clear next step, relevant proof, qualifying budget early, prompt follow-up, and logging 20-30 proposals before judging. Benchmark claims (30-40%, 60%, +20-40% from social proof) are vendor/blog anecdotes, not used as facts. Sources: https://dev.to/aidaserviceasglitch/freelance-proposal-mistakes-that-kill-your-win-rate-and-how-to-fix-each-one-15hi , https://www.goforma.com/business-resources/creating-freelance-proposals-that-win-deals , https://gettti.me/blog/how-to-write-freelance-proposals-that-clients-actually-read , https://www.jobbers.io/the-complete-proposal-win-rate-optimization-guide/ , https://waco3.io/blog/average-rfp-win-rate/
+- Shipped: guide https://sendinvoicefree.com/guides/freelance-proposal-win-rate-guide/ (~945 words; links proposal win-rate calculator, effective-rate, deposit, scope-creep, post-mortem guides). Example checked: 1.5x40+1=61; x20=1,220; /3=406.67; break-even 61/2500=2.44%; selective 10x(3x40+1)=1,210; /3=403.33. Build+check pass (115 pages).
+- Metrics: none.
+- Next: estimate/quote mode, profession court reporter, calculator ~Dec 8-9.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
