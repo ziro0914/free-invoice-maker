@@ -489,3 +489,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, profession court reporter, calculator ~Dec 8-9.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-07 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (court reporter / proofreader invoices): court reporter invoices list proceeding, appearance fee, per-page original vs copy, expedite/realtime add-ons; rates vary and may be capped by courts (vendor sources, ranges not used as claims). Proofreader: word count x per-word rate, rush and extra passes separate; rate sources differ (EFA chart vs vendor guides). Sources: https://readbackhq.com/guides/court-reporter-page-rates/ , https://depostack.com/blog/per-page-rates/ , https://invoicequickly.com/templates/court-reporter-invoice-template , https://www.freelancerates.net/proofreader , https://aviy.ai/blog/proofreader-invoice-template , https://invoiceblitz.com/proofreader-invoice-template
+- Shipped: professions https://sendinvoicefree.com/invoice-template/court-reporter/ and https://sendinvoicefree.com/invoice-template/proofreader/. Sample math: court 150+120x4.5=540+120x1.5=180+120x1=120 -> 990; proofreader 40000x0.025=1000+40000x0.005=200+3x40=120+40 -> 1360. Build+check pass (117 pages).
+- Metrics: none.
+- Next: estimate/quote mode, calculator ~Dec 8-9 (client concentration risk / retainer churn), professions copy editor, transcriptionist.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

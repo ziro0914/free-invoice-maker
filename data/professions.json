@@ -3359,5 +3359,117 @@
       }
     ],
     "payment_terms": "Due within 14 days of report delivery, or per your engagement agreement."
+  },
+  {
+    "slug": "court-reporter",
+    "name": "Court Reporter",
+    "plural": "Court Reporters",
+    "keyword": "court reporter invoice template",
+    "title": "Free Court Reporter Invoice Template | Free Invoice Maker",
+    "description": "Court Reporter invoice template with original transcript pages, copies, appearance fee and expedite surcharge as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Court Reporter invoice template with original transcript pages, copies, appearance fee and expedite surcharge as separate lines. Customize it, export a free PDF, no account needed.",
+      "Show the case caption, proceeding date and page count on the invoice, and bill original pages and copy pages as separate lines because they usually carry different per-page rates. Rates and any statutory caps vary by court and jurisdiction, so confirm yours."
+    ],
+    "items": [
+      {
+        "desc": "Appearance fee, deposition (half day)",
+        "qty": 1,
+        "rate": 150
+      },
+      {
+        "desc": "Original transcript (pages)",
+        "qty": 120,
+        "rate": 4.5
+      },
+      {
+        "desc": "Transcript copy for co-counsel (pages)",
+        "qty": 120,
+        "rate": 1.5
+      },
+      {
+        "desc": "Expedited delivery surcharge (pages)",
+        "qty": 120,
+        "rate": 1
+      }
+    ],
+    "tips": [
+      "Reference the case caption, deponent or witness name, proceeding date and page count.",
+      "Bill original pages and copies on separate lines with their own per-page rate.",
+      "Show expedite, realtime, rough draft and exhibit charges as their own lines.",
+      "Check whether a court rule or agency contract caps your per-page rates.",
+      "Include delivery format and date so the client can match the invoice to the transcript."
+    ],
+    "faq": [
+      {
+        "q": "What should a court reporter invoice include?",
+        "a": "The case name or caption, proceeding date, who ordered it, page count, per-page rate, appearance fee, any copy or expedite charges, the total, and payment terms."
+      },
+      {
+        "q": "How do I bill copies versus the original?",
+        "a": "List them as separate lines. Copies are commonly priced differently from the original, so use the rates in your agency agreement or local schedule."
+      },
+      {
+        "q": "Are court reporter fees capped?",
+        "a": "Some courts and jurisdictions set maximum or fixed rates for certain transcripts. Check the rules that apply to you before setting your rate."
+      }
+    ],
+    "payment_terms": "Due within 30 days of transcript delivery, or per your agency or court agreement."
+  },
+  {
+    "slug": "proofreader",
+    "name": "Proofreader",
+    "plural": "Proofreaders",
+    "keyword": "proofreader invoice template",
+    "title": "Free Proofreader Invoice Template | Free Invoice Maker",
+    "description": "Proofreader invoice template with word count, per-word rate, rush fee and extra review as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Proofreader invoice template with word count, per-word rate, rush fee and extra review as separate lines. Customize it, export a free PDF, no account needed.",
+      "Show the word count and the per-word or hourly rate on each line so the client can see how the total was reached, and agree the scope (proofreading versus copyediting) before you start."
+    ],
+    "items": [
+      {
+        "desc": "Proofreading, manuscript (words)",
+        "qty": 40000,
+        "rate": 0.025
+      },
+      {
+        "desc": "Rush turnaround surcharge (words)",
+        "qty": 40000,
+        "rate": 0.005
+      },
+      {
+        "desc": "Second review pass of revised chapters (hours)",
+        "qty": 3,
+        "rate": 40
+      },
+      {
+        "desc": "Style sheet preparation",
+        "qty": 1,
+        "rate": 40
+      }
+    ],
+    "tips": [
+      "Agree whether the rate is per word, per page or per hour, and say so on each line.",
+      "Record the final word count and how it was measured.",
+      "Keep proofreading, copyediting and rush fees as separate lines.",
+      "Mention the revision rounds included in the quote.",
+      "Rates differ by subject and market, so check current guides before quoting."
+    ],
+    "faq": [
+      {
+        "q": "Should I charge per word or per hour?",
+        "a": "Per-word pricing is common for clear-cut jobs, and hourly pricing suits messy or unpredictable files. Agree which in writing before you begin."
+      },
+      {
+        "q": "What should a proofreading invoice include?",
+        "a": "The document title, word count, rate, any rush or extra-pass charges, the total, and payment terms."
+      },
+      {
+        "q": "How do I handle a document that grows after the quote?",
+        "a": "Bill the extra words as a separate line at the agreed rate, and note the revised count."
+      }
+    ],
+    "payment_terms": "Due within 14 days of delivering the proofed file."
   }
 ]

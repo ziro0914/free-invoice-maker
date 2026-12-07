@@ -63,3 +63,4 @@
 - (2026-12-04) Done: hourly-to-annual guide. Ideas: pipeline/win-rate guide; estimate/quote mode; professions court reporter, locksmith, tailor; calculator ~Dec 6-7.
 - (2026-12-05) Done: proposal win rate & cost per win calculator. Ideas: guide 'freelance proposal win rate: what's a good one and how to improve' linking it; estimate/quote mode; professions court reporter, locksmith-adjacent; calculator ~Dec 8-9.
 - (2026-12-06) Done: proposal win-rate guide. Ideas: estimate/quote mode; profession court reporter; calculator ~Dec 8-9 (e.g. retainer churn / client concentration risk).
+- (2026-12-07) Done: professions court-reporter, proofreader. Ideas: calculator ~Dec 8-9 (client concentration risk); estimate/quote mode; professions transcriptionist, copy editor, paralegal.
