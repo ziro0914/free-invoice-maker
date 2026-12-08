@@ -585,6 +585,18 @@ return [['Win rate',wr.toFixed(1)+'%',1],['Proposals per win',v.won>0?(v.sent/v.
     faq: [['How do I calculate my freelance proposal win rate?', 'Divide the projects you won by the proposals you sent. For example, 3 wins from 20 proposals is a 15% win rate, or about 6.7 proposals per client. Use a long enough window (a few months) so one lucky or unlucky week does not distort it, and count only proposals you actually sent.'],
       ['What does a client cost me to win?', 'Add up the time and direct costs of every proposal, then divide by the wins. With 1.5 hours at 40 per hour plus 1 of direct cost, one proposal costs 61; 20 proposals cost 1,220, so each of the 3 wins cost about 406.67. Your break-even win rate is the cost of one proposal divided by the average fee: 61 / 2,500 = 2.44%. The inputs are placeholders, not benchmarks; typical win rates vary widely by niche and lead source. This is a rough estimate, not financial advice.']],
   },
+  {
+    slug: 'client-concentration-risk-calculator', name: 'Client concentration risk calculator',
+    title: 'Client Concentration Risk Calculator for Freelancers | Free',
+    description: 'Free calculator for freelancers: enter income from your biggest client and from everyone else, your monthly costs and savings to see your client concentration, the monthly gap if that client leaves and how many months your savings last.',
+    h1: 'Client Concentration Risk Calculator', intro: 'What happens to your income if your biggest client leaves? Enter what your top client pays each month, what all other clients pay, your monthly costs and your savings to see your concentration, the monthly gap and how long your savings would last.',
+    fields: [['top', 'Monthly income from your biggest client', 3000, '100'], ['rest', 'Monthly income from all other clients', 5000, '100'], ['exp', 'Monthly costs you must cover (business + personal)', 6000, '100'], ['sav', 'Savings you could draw on', 9000, '500']],
+    compute: `var tot=v.top+v.rest,sh=tot>0?v.top/tot*100:0,gap=v.exp-v.rest,runway=gap>0?v.sav/gap:0;
+return [['Total monthly income',m(tot)],['Share from your biggest client',sh.toFixed(1)+'%',1],['Monthly income if that client leaves',m(v.rest)],[gap>0?'Monthly shortfall against your costs':'Monthly surplus against your costs',m(Math.abs(gap)),1],['Months your savings would last',gap>0?(v.sav>0?runway.toFixed(1):'0'):'Costs still covered',1],['New income needed to replace them',m(v.top)]];`,
+    cta: ['Keep a lead pipeline so one client is never your whole business', 'The Freelance Client Tracker & Onboarding System spreadsheet has a lead pipeline with follow-up reminders, a 9-step onboarding checklist and project deadlines. Excel + Google Sheets.', 'Get it ($12)', 'https://ziroflux4.gumroad.com/l/client-tracker'],
+    faq: [['How do I calculate client concentration?', 'Divide the income from one client by your total income over the same period, then multiply by 100. For example, 3,000 from your biggest client out of 8,000 total a month is 37.5%. Sources disagree on what is too high (cutoffs from 10% to 50% are quoted), so treat any single number as a rough guide and watch whether your share trends up over time.'],
+      ['What if my biggest client leaves?', 'Your income falls to what the other clients pay. In the example that is 5,000 against 6,000 of monthly costs, a 1,000 shortfall, so 9,000 of savings would last about 9 months. The figures are placeholders; use your own, and remember that tax and irregular costs can change the picture. This is a rough estimate, not financial advice.']],
+  },
 ];
 
 function buildCalcs() {

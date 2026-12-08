@@ -497,3 +497,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, calculator ~Dec 8-9 (client concentration risk / retainer churn), professions copy editor, transcriptionist.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-08 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (client concentration risk): sources agree share = top client revenue / total revenue; flagged thresholds vary widely (10%, 25-30%, 30-40%, 40-50%), so no single cutoff is claimed. Sources: https://www.klipfolio.com/resources/kpi-examples/saas/customer-concentration , https://joinotto.com/blog/manage-client-concentration-risks-diversify-income , https://www.freeagent.com/us/guides/small-business/customer-concentration/ , https://tool.teamzlab.com/freelance/client-concentration-risk-calculator/ , https://b2blauncher.com/ep401/
+- Shipped: calculator https://sendinvoicefree.com/tools/client-concentration-risk-calculator/ (cta -> client-tracker $12, existing wording). Hand check: total 8,000; share 3000/8000=37.5%; others 5,000 vs costs 6,000 -> gap 1,000; 9,000/1,000=9 months. Build+check pass (118 pages).
+- Metrics: none.
+- Next: client concentration guide linking it, estimate/quote mode, professions transcriptionist, copy editor, paralegal.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Concentration Risk Calculator for Freelancers | Free</title>
+<meta name="description" content="Free calculator for freelancers: enter income from your biggest client and from everyone else, your monthly costs and savings to see your client concentration, the monthly gap if that client leaves and how many months your savings last.">
+<link rel="canonical" href="https://sendinvoicefree.com/tools/client-concentration-risk-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Client Concentration Risk Calculator for Freelancers | Free">
+<meta property="og:description" content="Free calculator for freelancers: enter income from your biggest client and from everyone else, your monthly costs and savings to see your client concentration, the monthly gap if that client leaves and how many months your savings last.">
+<meta property="og:url" content="https://sendinvoicefree.com/tools/client-concentration-risk-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="google-site-verification" content="3If-J_jyE53T0GJQzYqkmcp2Di-C6HBnpSSMbsbkgFY">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M9 8h14M9 14h14M9 20h9' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-08">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate client concentration?","acceptedAnswer":{"@type":"Answer","text":"Divide the income from one client by your total income over the same period, then multiply by 100. For example, 3,000 from your biggest client out of 8,000 total a month is 37.5%. Sources disagree on what is too high (cutoffs from 10% to 50% are quoted), so treat any single number as a rough guide and watch whether your share trends up over time."}},{"@type":"Question","name":"What if my biggest client leaves?","acceptedAnswer":{"@type":"Answer","text":"Your income falls to what the other clients pay. In the example that is 5,000 against 6,000 of monthly costs, a 1,000 shortfall, so 9,000 of savings would last about 9 months. The figures are placeholders; use your own, and remember that tax and irregular costs can change the picture. This is a rough estimate, not financial advice."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCQQKEBJ2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MQCQQKEBJ2');</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/">Free<b>Invoice</b>Maker</a>
+  <nav><a href="/invoice-templates/">Templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a></nav>
+</div></header>
+<main><section class="wrap hero"><h1>Client Concentration Risk Calculator</h1><p>What happens to your income if your biggest client leaves? Enter what your top client pays each month, what all other clients pay, your monthly costs and your savings to see your concentration, the monthly gap and how long your savings would last. Free, no sign-up.</p></section>
+<section class="wrap tool" style="margin:18px auto 40px">
+<form class="card" id="calc" onsubmit="return false"><fieldset><legend>Your numbers</legend><div class="grid2"><label>Monthly income from your biggest client<input data-k="top" type="number" inputmode="decimal" min="0" step="100" value="3000"></label><label>Monthly income from all other clients<input data-k="rest" type="number" inputmode="decimal" min="0" step="100" value="5000"></label><label>Monthly costs you must cover (business + personal)<input data-k="exp" type="number" inputmode="decimal" min="0" step="100" value="6000"></label><label>Savings you could draw on<input data-k="sav" type="number" inputmode="decimal" min="0" step="500" value="9000"></label></div></fieldset></form>
+<div class="card" id="out" aria-live="polite"></div>
+</section>
+<article class="wrap content">
+<aside class="partner product"><strong>Keep a lead pipeline so one client is never your whole business</strong> The Freelance Client Tracker &amp; Onboarding System spreadsheet has a lead pipeline with follow-up reminders, a 9-step onboarding checklist and project deadlines. Excel + Google Sheets. <a href="https://ziroflux4.gumroad.com/l/client-tracker" rel="noopener" target="_blank">Get it ($12) →</a></aside>
+<h2>How do I calculate client concentration?</h2><p>Divide the income from one client by your total income over the same period, then multiply by 100. For example, 3,000 from your biggest client out of 8,000 total a month is 37.5%. Sources disagree on what is too high (cutoffs from 10% to 50% are quoted), so treat any single number as a rough guide and watch whether your share trends up over time.</p><h2>What if my biggest client leaves?</h2><p>Your income falls to what the other clients pay. In the example that is 5,000 against 6,000 of monthly costs, a 1,000 shortfall, so 9,000 of savings would last about 9 months. The figures are placeholders; use your own, and remember that tax and irregular costs can change the picture. This is a rough estimate, not financial advice.</p>
+<p class="small">Estimates only. Not tax, legal or financial advice. <a href="/tools/">More free tools</a></p>
+</article>
+<script>
+(function(){
+function m(x){return (x<0?'-':'')+'$'+Math.abs(x).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function calc(v){var tot=v.top+v.rest,sh=tot>0?v.top/tot*100:0,gap=v.exp-v.rest,runway=gap>0?v.sav/gap:0;
+return [['Total monthly income',m(tot)],['Share from your biggest client',sh.toFixed(1)+'%',1],['Monthly income if that client leaves',m(v.rest)],[gap>0?'Monthly shortfall against your costs':'Monthly surplus against your costs',m(Math.abs(gap)),1],['Months your savings would last',gap>0?(v.sav>0?runway.toFixed(1):'0'):'Costs still covered',1],['New income needed to replace them',m(v.top)]];}
+function run(){var v={};document.querySelectorAll('#calc [data-k]').forEach(function(e){v[e.dataset.k]=parseFloat(e.value)||0});
+ document.getElementById('out').innerHTML='<h2 style="margin-top:0">Result</h2><table style="width:100%">'+calc(v).map(function(r){
+  return '<tr><td>'+(r[2]?'<b>'+r[0]+'</b>':r[0])+'</td><td style="text-align:right'+(r[2]?';font-size:1.3em':'')+'">'+(r[2]?'<b>'+r[1]+'</b>':r[1])+'</td></tr>'}).join('')+'</table>';}
+document.getElementById('calc').addEventListener('input',run);run();
+})();
+</script></main>
+<footer class="site"><div class="wrap">
+  <p><a href="/">Invoice generator</a><a href="/invoice-templates/">Invoice templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a><a href="/about/">About</a><a href="/privacy/">Privacy</a></p>
+  <p>© 2026 Free Invoice Maker. Free forever, no sign-up. Your data stays in your browser. Not tax or legal advice.</p>
+</div></footer>
+
+</body>
+</html>
