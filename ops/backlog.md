@@ -65,3 +65,4 @@
 - (2026-12-06) Done: proposal win-rate guide. Ideas: estimate/quote mode; profession court reporter; calculator ~Dec 8-9 (e.g. retainer churn / client concentration risk).
 - (2026-12-07) Done: professions court-reporter, proofreader. Ideas: calculator ~Dec 8-9 (client concentration risk); estimate/quote mode; professions transcriptionist, copy editor, paralegal.
 - (2026-12-08) Done: client concentration risk calculator. Ideas: concentration/diversifying-income guide; estimate/quote mode; professions transcriptionist, copy editor, paralegal.
+- (2026-12-09) Done: client-concentration guide. Ideas: estimate/quote mode; professions transcriptionist, copy editor, paralegal; calculator ~Dec 11 (freelance revenue-per-client / cash runway).

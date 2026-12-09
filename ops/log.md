@@ -505,3 +505,11 @@
 - Metrics: none.
 - Next: client concentration guide linking it, estimate/quote mode, professions transcriptionist, copy editor, paralegal.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-09 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (diversifying away from one client): sources agree on measuring top-client share, diversifying while the big client still pays, re-engaging past clients/referrals, growing small accounts, and holding a cash reserve; thresholds disagree (15-50%), so none claimed as fact. Sources: https://solofinancestack.com/financial-os/client-concentration-risk-for-freelancers , https://solofinancestack.com/financial-os/revenue-diversification-for-freelancers , https://duedropin.com/blog/when-one-client-is-40-of-your-revenue-the-quiet-risk-and-how-to-diversify/ , https://gruv.ai/blog/ways-to-diversify-freelance-income , https://solidgigs.com/blog/building-a-smarter-freelance-income-strategy-through-better-financial-decisions/
+- Shipped: guide https://sendinvoicefree.com/guides/client-concentration-risk-freelancers-guide/ (~900 words; links concentration, emergency fund, how-many-clients calculators + 5 guides). Example checked: 3000/8000=37.5%; 5000 vs 6000 costs -> 1,000 gap; 9000/1000=9 months. Build+check pass (119 pages).
+- Metrics: none.
+- Next: estimate/quote mode, professions transcriptionist, copy editor, paralegal; calculator ~Dec 11-12.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
