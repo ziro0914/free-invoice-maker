@@ -513,3 +513,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, professions transcriptionist, copy editor, paralegal; calculator ~Dec 11-12.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-10 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open, no new owner info; config.json unchanged.
+- Research (transcription / copyediting rates): transcription rates cluster ~$0.75-2.50 per audio minute, legal higher, with surcharges for difficult audio, extra speakers, rush; per-minute is not hourly pay (typical ~3:1 typing ratio). EFA chart gives median ranges per word/hour/page and says it neither sets rates nor advises; secondary sources disagree, so no rates claimed as fact. Sources: https://www.freelancerates.net/transcriptionist , https://sonix.ai/how-much-does-transcription-cost , https://designrr.io/what-should-you-pay-for-transcription/ , https://www.the-efa.org/rates/ , https://www.ma-editorial.com/post/copy-editing-prices
+- Shipped: professions https://sendinvoicefree.com/invoice-template/transcriptionist/ and https://sendinvoicefree.com/invoice-template/copy-editor/. Sample math: transcription 120x1.5=180 + 120x0.25=30 + 30x0.75=22.5 + 120x0.1=12 -> 244.50; copy editor 60000x0.03=1800 + 60000x0.005=300 + 4x45=180 + 60 -> 2,340. Build+check pass (121 pages).
+- Metrics: none.
+- Next: estimate/quote mode, paralegal profession, calculator ~Dec 11-12 (revenue-per-client / cash runway), transcription-rates guide.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

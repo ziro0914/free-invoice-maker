@@ -3471,5 +3471,117 @@
       }
     ],
     "payment_terms": "Due within 14 days of delivering the proofed file."
+  },
+  {
+    "slug": "transcriptionist",
+    "name": "Transcriptionist",
+    "plural": "Transcriptionists",
+    "keyword": "transcriptionist invoice template",
+    "title": "Free Transcriptionist Invoice Template | Free Invoice Maker",
+    "description": "Transcriptionist invoice template with audio minutes, per-minute rate, difficult-audio and rush surcharges as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Transcriptionist invoice template with audio minutes, per-minute rate, difficult-audio and rush surcharges as separate lines. Customize it, export a free PDF, no account needed.",
+      "Bill by audio minute, not by the minutes you spend typing, and list difficult-audio, extra-speaker and rush charges separately so the client sees why the total moved."
+    ],
+    "items": [
+      {
+        "desc": "Transcription, standard turnaround (audio minutes)",
+        "qty": 120,
+        "rate": 1.5
+      },
+      {
+        "desc": "Difficult audio / multiple speakers surcharge (audio minutes)",
+        "qty": 120,
+        "rate": 0.25
+      },
+      {
+        "desc": "Rush turnaround surcharge (audio minutes)",
+        "qty": 30,
+        "rate": 0.75
+      },
+      {
+        "desc": "Timestamps every 30 seconds (audio minutes)",
+        "qty": 120,
+        "rate": 0.1
+      }
+    ],
+    "tips": [
+      "State the rate per audio minute (or audio hour) on every line.",
+      "Record the total audio length and how it was measured.",
+      "Charge noise, accents, technical terms and extra speakers as separate lines.",
+      "Put turnaround time and any rush fee in the quote before you start.",
+      "Rates vary by field and market, so check current rate guides before quoting."
+    ],
+    "faq": [
+      {
+        "q": "Should I charge per audio minute or per hour worked?",
+        "a": "Per audio minute is the usual convention because clients know their recording length. Your effective hourly pay depends on how long each audio minute takes you to type, so price with that in mind."
+      },
+      {
+        "q": "What should a transcription invoice include?",
+        "a": "The file or project name, audio length, rate, any difficulty, timestamp or rush charges, the total, and payment terms."
+      },
+      {
+        "q": "How do I handle poor audio found after the quote?",
+        "a": "Tell the client early, then bill the extra effort as a separate surcharge line at the rate you agreed or a revised rate they approve."
+      }
+    ],
+    "payment_terms": "Due within 14 days of delivering the transcript."
+  },
+  {
+    "slug": "copy-editor",
+    "name": "Copy Editor",
+    "plural": "Copy Editors",
+    "keyword": "copy editor invoice template",
+    "title": "Free Copy Editor Invoice Template | Free Invoice Maker",
+    "description": "Copy editor invoice template with word count, per-word rate, rush fee and extra editing pass as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Copy editor invoice template with word count, per-word rate, rush fee and extra editing pass as separate lines. Customize it, export a free PDF, no account needed.",
+      "Say whether you are charging per word, per page or per hour, show the word count, and keep extra rounds, rush fees and style-sheet work on their own lines."
+    ],
+    "items": [
+      {
+        "desc": "Copyediting, manuscript (words)",
+        "qty": 60000,
+        "rate": 0.03
+      },
+      {
+        "desc": "Rush turnaround surcharge (words)",
+        "qty": 60000,
+        "rate": 0.005
+      },
+      {
+        "desc": "Second pass on revised chapters (hours)",
+        "qty": 4,
+        "rate": 45
+      },
+      {
+        "desc": "Style sheet and query list",
+        "qty": 1,
+        "rate": 60
+      }
+    ],
+    "tips": [
+      "Agree the type of edit (copyedit, line edit, proofread) in writing before you start.",
+      "Show the final word count and how it was counted.",
+      "Keep rush fees and extra rounds as separate lines.",
+      "State how many revision passes the quote includes.",
+      "Rates vary by genre and market; benchmark charts are guides, not price lists, so check current figures."
+    ],
+    "faq": [
+      {
+        "q": "Should I charge per word or per hour?",
+        "a": "Per word gives the client a clear total, while hourly can suit messy files. Pick one, put it in the quote, and state it on each invoice line."
+      },
+      {
+        "q": "What should a copyediting invoice include?",
+        "a": "Project title, word count, rate, any rush, extra-pass or style-sheet lines, the total, and payment terms."
+      },
+      {
+        "q": "How do I bill a manuscript that grows after the quote?",
+        "a": "Bill the added words as a separate line at the agreed rate and note the revised word count."
+      }
+    ],
+    "payment_terms": "Due within 14 days of delivering the edited manuscript."
   }
 ]
