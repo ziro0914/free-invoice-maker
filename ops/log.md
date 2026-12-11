@@ -521,3 +521,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, paralegal profession, calculator ~Dec 11-12 (revenue-per-client / cash runway), transcription-rates guide.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-11 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (freelancer utilization rate): formula = billable hours / hours worked (some use available hours); agency benchmarks quoted 70-80%, solo-specific sources 55-75%, all vendor sources so not used as claims; very high utilization can mean sales/admin/rest squeezed. Sources: https://www.getharvest.com/calculators/utilization-rate-calculator-for-freelancers , https://everhour.com/calculators/utilization-rate-calculator-for-freelancers , https://toggl.com/resources/billable-utilization/ , https://dev.to/landolio/the-freelance-utilisation-trap-why-working-more-hours-is-making-your-business-worse-4pp8 , https://asana.com/resources/utilization-rate.md
+- Shipped: calculator https://sendinvoicefree.com/tools/freelance-utilization-rate-calculator/ (cta -> rate-calculator $7, existing wording). Hand check: 26/40=65%; 26x60=1,560; /40=39/h; goal 2,000/26=76.92/h; 2,000/60=33.3 h -> 83.3% utilization. Build+check pass (122 pages).
+- Metrics: none.
+- Next: utilization-rate guide linking it, estimate/quote mode, professions paralegal, translator.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
