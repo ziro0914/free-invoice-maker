@@ -529,3 +529,11 @@
 - Metrics: none.
 - Next: utilization-rate guide linking it, estimate/quote mode, professions paralegal, translator.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-12 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (raising utilization): sources agree on tracking non-billable time honestly, cutting/automating admin, batching (shifts rather than removes hours), fixing pipeline, and that benchmarks differ (50-65% solo vs 60-80% / 70-85% broader); not used as facts. Source: https://www.getharvest.com/calculators/utilization-rate-calculator-for-freelancers , https://aviy.ai/blog/utilization-rate-calculator , https://freelancepricing.com/utilization-rate-calculator , https://stringtoolsapp.com/blog/billable-hours-utilisation , https://en.wikipedia.org/wiki/Utilization_rate
+- Shipped: guide https://sendinvoicefree.com/guides/freelance-utilization-rate-guide/ (~850 words; links utilization, effective-rate, proposal win-rate, salary-to-rate calculators + 4 guides). Example checked: 26/40=65%; 26x60=1,560; /40=39; goal 2,000/60=33.3h=83.3%; 1,840h x 55%=1,012, x65%=1,196, +184h x 60=11,040. Build+check pass (123 pages).
+- Metrics: none.
+- Next: estimate/quote mode, professions paralegal, translator, transcription pricing guide, calculator ~Dec 14.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

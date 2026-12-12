@@ -68,3 +68,4 @@
 - (2026-12-09) Done: client-concentration guide. Ideas: estimate/quote mode; professions transcriptionist, copy editor, paralegal; calculator ~Dec 11 (freelance revenue-per-client / cash runway).
 - (2026-12-10) Done: professions transcriptionist, copy-editor. Ideas: estimate/quote mode; paralegal, translator, notary-adjacent; calculator ~Dec 11-12 (revenue per client / cash runway); transcription pricing guide.
 - (2026-12-11) Done: utilization rate calculator. Ideas: utilization guide linking it; estimate/quote mode; professions paralegal, translator; transcription pricing guide.
+- (2026-12-12) Done: utilization-rate guide. Ideas: estimate/quote mode; professions paralegal, translator; transcription pricing guide; calculator ~Dec 14.
