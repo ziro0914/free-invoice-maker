@@ -3583,5 +3583,117 @@
       }
     ],
     "payment_terms": "Due within 14 days of delivering the edited manuscript."
+  },
+  {
+    "slug": "paralegal",
+    "name": "Paralegal",
+    "plural": "Paralegals",
+    "keyword": "paralegal invoice template",
+    "title": "Free Paralegal Invoice Template | Free Invoice Maker",
+    "description": "Paralegal invoice template with matter reference, hourly tasks, flat-fee filings and expenses as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Paralegal invoice template with matter reference, hourly tasks, flat-fee filings and expenses as separate lines. Customize it, export a free PDF, no account needed.",
+      "Put the matter name or reference on the invoice, describe each task with its date and time, and keep flat fees and reimbursable expenses on their own lines so the supervising attorney or firm can reconcile them quickly."
+    ],
+    "items": [
+      {
+        "desc": "Document review and summary (hours)",
+        "qty": 6,
+        "rate": 45
+      },
+      {
+        "desc": "Drafting discovery responses (hours)",
+        "qty": 4,
+        "rate": 50
+      },
+      {
+        "desc": "Court filing preparation, flat fee",
+        "qty": 1,
+        "rate": 120
+      },
+      {
+        "desc": "Courier and filing fees (reimbursed at cost)",
+        "qty": 1,
+        "rate": 38
+      }
+    ],
+    "tips": [
+      "Add the matter name or reference number to every invoice.",
+      "Describe each task with the date and time spent, not just 'legal support'.",
+      "State what a flat fee covers so scope is clear.",
+      "Show reimbursable expenses separately, with receipts available.",
+      "Ask the firm whether it needs specific time increments or invoice formats, and check your local rules on what paralegals may bill and how."
+    ],
+    "faq": [
+      {
+        "q": "Should a freelance paralegal bill hourly or flat fee?",
+        "a": "Either can work. Hourly suits open-ended research and review; flat fees suit defined tasks such as a filing package. Agree the method with the firm in writing before starting."
+      },
+      {
+        "q": "What should a paralegal invoice include?",
+        "a": "Your details, the firm or client, the matter reference, dated task descriptions with time or flat fee, expenses, the total, and payment terms."
+      },
+      {
+        "q": "Can I collect a retainer?",
+        "a": "Rules on retainers and trust accounts vary by jurisdiction and by who engages you. Check your local rules and the engagement terms before collecting or applying one."
+      }
+    ],
+    "payment_terms": "Due within 30 days of invoice date, or as set in the engagement agreement."
+  },
+  {
+    "slug": "interpreter",
+    "name": "Interpreter",
+    "plural": "Interpreters",
+    "keyword": "interpreter invoice template",
+    "title": "Free Interpreter Invoice Template | Free Invoice Maker",
+    "description": "Interpreter invoice template with assignment hours, minimum booking, travel time and late-cancellation fee as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Interpreter invoice template with assignment hours, minimum booking, travel time and late-cancellation fee as separate lines. Customize it, export a free PDF, no account needed.",
+      "State the language pair, assignment date and booked time, then keep minimum bookings, travel and cancellation charges on separate lines so the agency or client can match them to your terms."
+    ],
+    "items": [
+      {
+        "desc": "Consecutive interpreting, Spanish-English (hours)",
+        "qty": 3,
+        "rate": 60
+      },
+      {
+        "desc": "Additional hour beyond booking (hours)",
+        "qty": 1,
+        "rate": 60
+      },
+      {
+        "desc": "Travel time (hours)",
+        "qty": 1.5,
+        "rate": 30
+      },
+      {
+        "desc": "Mileage (miles)",
+        "qty": 24,
+        "rate": 0.7
+      }
+    ],
+    "tips": [
+      "Name the language pair, setting and assignment date on the invoice.",
+      "State your minimum booking length and bill it even if the session ends early, if that is in your terms.",
+      "List travel time, mileage and parking separately.",
+      "Put your cancellation policy in the booking confirmation before the job.",
+      "Rates vary by language, setting and certification, so check current market rates before quoting."
+    ],
+    "faq": [
+      {
+        "q": "Do I invoice booked time or actual time?",
+        "a": "Follow your agreed terms. Many interpreters bill a minimum booking even when the session ends early, but this only works if the client accepted it in advance."
+      },
+      {
+        "q": "What should an interpreter invoice include?",
+        "a": "Language pair, assignment date and location, booked and actual time, rate, travel and expenses, any cancellation fee, the total, and payment terms."
+      },
+      {
+        "q": "How do I bill a late cancellation?",
+        "a": "Add a separate line referencing your cancellation policy and the notice given, as long as the client agreed to the policy beforehand."
+      }
+    ],
+    "payment_terms": "Due within 30 days of the assignment date."
   }
 ]

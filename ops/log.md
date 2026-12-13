@@ -537,3 +537,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, professions paralegal, translator, transcription pricing guide, calculator ~Dec 14.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-13 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (paralegal / interpreter invoicing; translator already existed): sources (vendor blogs) agree paralegal invoices need matter reference, dated task descriptions with time, flat fees noting scope, separate expenses; retainer/trust handling varies by jurisdiction so only hedged. Translator pages mention minimum fees and 20-50% rush surcharges (vendor figures, not used as facts). Sources: https://invoiceblitz.com/paralegal-invoice-items , https://voiceprice.byalif.app/blog/paralegal-invoice-guide/ , https://invoize.app/invoice-templates/paralegal-invoice-template/ , https://invoicequickly.com/blog/how-to-invoice-translator , https://aviy.ai/blog/translator-invoice-template
+- Shipped: professions https://sendinvoicefree.com/invoice-template/paralegal/ and https://sendinvoicefree.com/invoice-template/interpreter/ (translator slug already existed, swapped for interpreter). Sample math: paralegal 6x45=270 + 4x50=200 + 120 + 38 -> 628; interpreter 3x60=180 + 1x60=60 + 1.5x30=45 + 24x0.7=16.80 -> 301.80. Build+check pass (125 pages).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 14, professions court-interpreter-adjacent / sign language interpreter, notary guide.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
