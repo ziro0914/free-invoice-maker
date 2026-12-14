@@ -545,3 +545,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 14, professions court-interpreter-adjacent / sign language interpreter, notary guide.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-14 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (invoice payment terms vs real days-to-pay): vendor blogs report Net 30 invoices actually paid in roughly 33-47 days (Tofu median 34, eOneBill 33, Billbooks 47.2); sources are commercial and unverified, so only mentioned as "vendor figures vary" in the FAQ. Savings-set-aside calculators (fastlancer, econkit, rize) list retirement 10-20% of income; not used as facts. Sources: https://tofu.com/blog/invoice-payment-terms , https://www.billbooks.com/blog/invoice-payment-terms/ , https://www.eonebill.ai/blog/freelancer-payment-terms , https://www.fastlancer.org/en/freelancer-savings-calculator , https://rize.io/tools/rate-calculator
+- Shipped: calculator https://sendinvoicefree.com/tools/invoice-payment-delay-cash-flow-calculator/ (cta -> budget-planner $12, existing wording). Hand check: 6000/30=200/day; x45=9,000 outstanding; x30=6,000; extra 3,000; costs 4000/30=133.33/day -> 22.5 days; 9000/4000=2.25 months. Build+check pass (126 pages).
+- Metrics: none.
+- Next: payment-delay guide linking it, estimate/quote mode, professions sign-language interpreter, process server.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
