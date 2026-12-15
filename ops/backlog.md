@@ -71,3 +71,4 @@
 - (2026-12-12) Done: utilization-rate guide. Ideas: estimate/quote mode; professions paralegal, translator; transcription pricing guide; calculator ~Dec 14.
 - (2026-12-13) Done: professions paralegal, interpreter (translator existed). Ideas: estimate/quote mode; transcription pricing guide; calculator ~Dec 14; professions sign-language interpreter, process server.
 - (2026-12-14) Done: invoice payment delay cash flow calculator. Ideas: guide 'Net 30 really means 45? plan cash flow' linking it; estimate/quote mode; transcription pricing guide; professions sign-language interpreter, process server.
+- (2026-12-15) Done: payment-delay guide. Ideas: estimate/quote mode; professions sign-language interpreter, process server; calculator ~Dec 17.

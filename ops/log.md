@@ -553,3 +553,11 @@
 - Metrics: none.
 - Next: payment-delay guide linking it, estimate/quote mode, professions sign-language interpreter, process server.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-15 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (slow-paying clients / cash flow): runway = available cash (excl. tax money) / monthly baseline expenses, targets vary 1-6 months by source (rules of thumb); sources suggest deposits, Net 15, reminders, late-fee clause, pricing float into rate for long terms. A "39-day average" via Jobbers/Nimble Lancer is secondary and not used as a claim. Sources: https://nimblelancer.com/cash-flow-problems/ , https://www.selfemployed.com/slow-months-for-freelancers/ , https://www.cashflowcalendar.app/blog/feast-or-famine-freelance-cycle , https://invoicegeneratorpro.io/freelancer-cash-flow-guide/
+- Shipped: guide https://sendinvoicefree.com/guides/invoice-payment-delay-cash-flow-guide/ (~900 words; links the payment-delay calculator + 8 other pages). Example checked: 6000/30=200/day; x45=9,000; x30=6,000; extra 3,000; 4000/30=133.33 -> 22.5 days. Build+check pass (127 pages).
+- Metrics: none.
+- Next: estimate/quote mode, professions sign-language interpreter + process server, calculator ~Dec 17.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
