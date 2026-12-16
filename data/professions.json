@@ -3695,5 +3695,117 @@
       }
     ],
     "payment_terms": "Due within 30 days of the assignment date."
+  },
+  {
+    "slug": "sign-language-interpreter",
+    "name": "Sign Language Interpreter",
+    "plural": "Sign Language Interpreters",
+    "keyword": "sign language interpreter invoice template",
+    "title": "Free Sign Language Interpreter Invoice Template | Free Invoice Maker",
+    "description": "Sign language interpreter invoice template with booked hours, minimum booking, travel time and short-notice cancellation as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Sign language interpreter invoice template with booked hours, minimum booking, travel time and short-notice cancellation as separate lines. Customize it, export a free PDF, no account needed.",
+      "Name the assignment date, setting and booked time, then list minimum bookings, travel and cancellation charges on separate lines so the client or agency can match each one to your rate sheet."
+    ],
+    "items": [
+      {
+        "desc": "On-site ASL interpreting, 2-hour minimum (hours)",
+        "qty": 2,
+        "rate": 65
+      },
+      {
+        "desc": "Additional time beyond booking (hours)",
+        "qty": 0.5,
+        "rate": 65
+      },
+      {
+        "desc": "Travel time (hours)",
+        "qty": 1,
+        "rate": 30
+      },
+      {
+        "desc": "Mileage (miles)",
+        "qty": 20,
+        "rate": 0.7
+      }
+    ],
+    "tips": [
+      "Put the date, setting and booked start and end times on the invoice.",
+      "State your minimum booking and cancellation window in the booking confirmation before the job.",
+      "List travel time, mileage and parking as separate lines.",
+      "If the job needed a team interpreter, say so on the line description.",
+      "Rates vary by region, setting and credentials, so check current local rates before quoting."
+    ],
+    "faq": [
+      {
+        "q": "Do I bill the minimum if the session ends early?",
+        "a": "Follow your agreed terms. Many providers bill a stated minimum, but sources differ on early dismissal, so spell your policy out in the booking confirmation."
+      },
+      {
+        "q": "What should a sign language interpreter invoice include?",
+        "a": "Assignment date and setting, booked and actual times, rate, travel and expenses, any cancellation fee, the total and payment terms."
+      },
+      {
+        "q": "How do I bill a short-notice cancellation?",
+        "a": "Add a separate line that cites your cancellation policy and the notice given, as long as the client accepted the policy in advance."
+      }
+    ],
+    "payment_terms": "Due within 30 days of the assignment date."
+  },
+  {
+    "slug": "process-server",
+    "name": "Process Server",
+    "plural": "Process Servers",
+    "keyword": "process server invoice template",
+    "title": "Free Process Server Invoice Template | Free Invoice Maker",
+    "description": "Process server invoice template with base serve fee, extra attempts, rush service and mileage as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Process server invoice template with base serve fee, extra attempts, rush service and mileage as separate lines. Customize it, export a free PDF, no account needed.",
+      "Reference the case, the person served and the dates of each attempt, then keep rush fees, extra attempts and mileage on their own lines so the law firm can bill them through."
+    ],
+    "items": [
+      {
+        "desc": "Routine service of process (serve)",
+        "qty": 1,
+        "rate": 75
+      },
+      {
+        "desc": "Additional attempts beyond those included (attempts)",
+        "qty": 2,
+        "rate": 30
+      },
+      {
+        "desc": "Rush service surcharge (serve)",
+        "qty": 1,
+        "rate": 100
+      },
+      {
+        "desc": "Mileage outside service area (miles)",
+        "qty": 30,
+        "rate": 0.6
+      }
+    ],
+    "tips": [
+      "Put the case name or number and the person served on the invoice.",
+      "List each attempt with date and time if you bill attempts separately.",
+      "State how many attempts the base fee includes in your quote.",
+      "Itemize mileage, parking and filing costs separately.",
+      "Fees vary by area and court rules, so check local rules and current rates."
+    ],
+    "faq": [
+      {
+        "q": "Should extra attempts be billed separately?",
+        "a": "Many servers include a set number of attempts in the base fee and bill further ones separately. Say which applies in your quote."
+      },
+      {
+        "q": "What should a process server invoice include?",
+        "a": "Case reference, person served, dates of attempts, base fee, extra attempts, rush or mileage charges, the total and payment terms."
+      },
+      {
+        "q": "Can I bill rush service as a flat fee?",
+        "a": "Either a flat price or a surcharge is common. Show it as its own line and agree it with the client beforehand."
+      }
+    ],
+    "payment_terms": "Due within 30 days of the invoice date."
   }
 ]

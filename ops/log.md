@@ -561,3 +561,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, professions sign-language interpreter + process server, calculator ~Dec 17.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-16 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (1 comment, no new config info); config.json unchanged.
+- Research (process server / sign language interpreter billing): process-server pages (marketing, vary widely) describe base serve with included attempts, $20-50 extra attempts, rush as flat or surcharge, mileage ~$0.50-0.70 outside territory. Interpreter sources: two-hour minimums and 24-48h cancellation windows common, early-dismissal policy differs; not stated as facts. Sources: https://getwhattocharge.com/guides/process-server-fees , https://servecircuit.com/blog/how-much-does-process-server-cost/ , https://www.deafhh.org/interpreter-info , https://www.vitalsignsinterpreting.com/pricing , https://www.signlanguagestudiosllc.com/interpreter-rates-and-policies
+- Shipped: professions https://sendinvoicefree.com/invoice-template/sign-language-interpreter/ and https://sendinvoicefree.com/invoice-template/process-server/. Sample math: interpreter 2x65=130 + 0.5x65=32.5 + 1x30=30 + 20x0.7=14 -> 206.50; process server 75 + 2x30=60 + 100 + 30x0.6=18 -> 253. Build+check pass (129 pages).
+- Metrics: none.
+- Next: estimate/quote mode, calculator ~Dec 17, transcription pricing guide.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
