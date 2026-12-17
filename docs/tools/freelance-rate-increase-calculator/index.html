@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Rate Increase Calculator (Break-Even Client Loss) | Free</title>
+<meta name="description" content="Free calculator for freelancers: enter your current rate, billable hours and the raise you plan to see your new rate, how much work you can lose before income drops and what a raise is worth if you lose some clients.">
+<link rel="canonical" href="https://sendinvoicefree.com/tools/freelance-rate-increase-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Freelance Rate Increase Calculator (Break-Even Client Loss) | Free">
+<meta property="og:description" content="Free calculator for freelancers: enter your current rate, billable hours and the raise you plan to see your new rate, how much work you can lose before income drops and what a raise is worth if you lose some clients.">
+<meta property="og:url" content="https://sendinvoicefree.com/tools/freelance-rate-increase-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="google-site-verification" content="3If-J_jyE53T0GJQzYqkmcp2Di-C6HBnpSSMbsbkgFY">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M9 8h14M9 14h14M9 20h9' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css?v=2026-12-17">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much work can I lose after a rate increase before I earn less?","acceptedAnswer":{"@type":"Answer","text":"Your income stays level when the share of hours you lose equals 1 minus the old rate divided by the new rate. For example, going from 60 to 69 per hour (a 15% raise) breaks even at about 13.0% fewer hours: 100 hours at 60 is 6,000, and about 87 hours at 69 is also about 6,000. This assumes your costs do not change and that the lost hours are not replaced by other work."}},{"@type":"Question","name":"How much should I raise my freelance rate?","acceptedAnswer":{"@type":"Answer","text":"There is no single right figure. Guides from tool vendors often suggest modest yearly raises (10-15% is commonly quoted) with advance notice for existing clients, and a higher rate for new clients, but your market, niche and costs differ, so check what suits you. With 100 hours a month and a 15% raise, losing 5% of hours still leaves 69 x 95 = 6,555 against 6,000 today, about 555 more. The inputs are placeholders. This is a rough estimate, not financial advice."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCQQKEBJ2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MQCQQKEBJ2');</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/">Free<b>Invoice</b>Maker</a>
+  <nav><a href="/invoice-templates/">Templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a></nav>
+</div></header>
+<main><section class="wrap hero"><h1>Freelance Rate Increase Calculator</h1><p>Raising your rate can pay off even if you lose some work. Enter your current hourly rate, the billable hours you work in a month, the raise you are considering and the share of hours you expect to lose to see your new rate, the break-even point and your income either way. Free, no sign-up.</p></section>
+<section class="wrap tool" style="margin:18px auto 40px">
+<form class="card" id="calc" onsubmit="return false"><fieldset><legend>Your numbers</legend><div class="grid2"><label>Current hourly rate<input data-k="rate" type="number" inputmode="decimal" min="0" step="1" value="60"></label><label>Billable hours per month at the current rate<input data-k="hrs" type="number" inputmode="decimal" min="0" step="1" value="100"></label><label>Planned rate increase (%)<input data-k="raise" type="number" inputmode="decimal" min="0" step="1" value="15"></label><label>Share of hours you expect to lose after the raise (%)<input data-k="lost" type="number" inputmode="decimal" min="0" step="1" value="5"></label></div></fieldset></form>
+<div class="card" id="out" aria-live="polite"></div>
+</section>
+<article class="wrap content">
+<aside class="partner product"><strong>Test a raise before you announce it</strong> The Freelance Rate &amp; Pricing Calculator spreadsheet adds a project quote builder, side-by-side scenarios and a raise-your-rates simulator. Excel + Google Sheets. <a href="https://ziroflux4.gumroad.com/l/rate-calculator" rel="noopener" target="_blank">Get it ($7) →</a></aside>
+<h2>How much work can I lose after a rate increase before I earn less?</h2><p>Your income stays level when the share of hours you lose equals 1 minus the old rate divided by the new rate. For example, going from 60 to 69 per hour (a 15% raise) breaks even at about 13.0% fewer hours: 100 hours at 60 is 6,000, and about 87 hours at 69 is also about 6,000. This assumes your costs do not change and that the lost hours are not replaced by other work.</p><h2>How much should I raise my freelance rate?</h2><p>There is no single right figure. Guides from tool vendors often suggest modest yearly raises (10-15% is commonly quoted) with advance notice for existing clients, and a higher rate for new clients, but your market, niche and costs differ, so check what suits you. With 100 hours a month and a 15% raise, losing 5% of hours still leaves 69 x 95 = 6,555 against 6,000 today, about 555 more. The inputs are placeholders. This is a rough estimate, not financial advice.</p>
+<p class="small">Estimates only. Not tax, legal or financial advice. <a href="/tools/">More free tools</a></p>
+</article>
+<script>
+(function(){
+function m(x){return (x<0?'-':'')+'$'+Math.abs(x).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function calc(v){var nr=v.rate*(1+v.raise/100),be=nr>0?(1-v.rate/nr)*100:0,cur=v.rate*v.hrs,keep=v.hrs*(1-Math.min(v.lost,100)/100),nw=nr*keep,diff=nw-cur,bh=nr>0?cur/nr:0;
+return [['New hourly rate',m(nr),1],['Current monthly billings',m(cur)],['Break-even: share of hours you can lose',be.toFixed(1)+'%',1],['Hours per month that give the same income',bh.toFixed(1)],['Monthly billings after the expected loss',m(nw)],[diff>=0?'Monthly gain versus today':'Monthly loss versus today',m(Math.abs(diff)),1],['Hours you would work after the loss',keep.toFixed(1)]];}
+function run(){var v={};document.querySelectorAll('#calc [data-k]').forEach(function(e){v[e.dataset.k]=parseFloat(e.value)||0});
+ document.getElementById('out').innerHTML='<h2 style="margin-top:0">Result</h2><table style="width:100%">'+calc(v).map(function(r){
+  return '<tr><td>'+(r[2]?'<b>'+r[0]+'</b>':r[0])+'</td><td style="text-align:right'+(r[2]?';font-size:1.3em':'')+'">'+(r[2]?'<b>'+r[1]+'</b>':r[1])+'</td></tr>'}).join('')+'</table>';}
+document.getElementById('calc').addEventListener('input',run);run();
+})();
+</script></main>
+<footer class="site"><div class="wrap">
+  <p><a href="/">Invoice generator</a><a href="/invoice-templates/">Invoice templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a><a href="/about/">About</a><a href="/privacy/">Privacy</a></p>
+  <p>© 2026 Free Invoice Maker. Free forever, no sign-up. Your data stays in your browser. Not tax or legal advice.</p>
+</div></footer>
+
+</body>
+</html>

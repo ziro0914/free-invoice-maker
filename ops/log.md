@@ -569,3 +569,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, calculator ~Dec 17, transcription pricing guide.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-17 (daily run, cloud)
+- Owner info: OWNER_TODO empty; no new owner info; config.json unchanged.
+- Research (rate increases): sources agree break-even lost share = 1 - old/new rate (10% raise ~9.1%, 20% ~16.7%, 25% ~20%); vendor blogs suggest 10-15% yearly raises and 30-60 days notice for existing clients (vendor opinions, hedged in FAQ). Sources: https://tidytools.net/freelancer/freelance-rate-increase-calculator , https://econkit.com/blog/raise-your-freelance-rate-2026/ , https://mathbehind.com/blog/how-to-raise-your-freelance-rates-without-losing-clients
+- Shipped: calculator https://sendinvoicefree.com/tools/freelance-rate-increase-calculator/ (cta -> rate-calculator $7, existing wording). Hand check: 60*1.15=69; break-even 1-60/69=13.04%; 6000/69=86.96 h; 5% loss -> 69*95=6,555, +555. Build+check pass (130 pages).
+- Metrics: none.
+- Next: rate-increase guide linking it, estimate/quote mode, transcription pricing guide.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
