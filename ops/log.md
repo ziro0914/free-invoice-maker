@@ -577,3 +577,11 @@
 - Metrics: none.
 - Next: rate-increase guide linking it, estimate/quote mode, transcription pricing guide.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-18 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 still open, no new config info; config.json unchanged.
+- Research (rate-increase notice): sources suggest 30 days minimum notice, 60-90 for retainers; send as standalone email; none quantify break-even (our own arithmetic). Sources: https://solidgigs.com/blog/how-to-raise-your-freelance-rates/ , https://www.flexjobs.com/blog/post/how-to-raise-your-freelance-rates , https://blog.bloom.io/price-increase-letter/ , https://twine.net/blog/how-to-raise-your-rates
+- Shipped: guide https://sendinvoicefree.com/guides/rate-increase-email-template-existing-clients/ (~1030 words, links the rate-increase calculator). Math check: 1-60/69=13.04%. Build+check pass (131 pages).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, new professions or calculator ~Dec 20.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
