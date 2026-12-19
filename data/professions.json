@@ -3807,5 +3807,117 @@
       }
     ],
     "payment_terms": "Due within 30 days of the invoice date."
+  },
+  {
+    "slug": "upholsterer",
+    "name": "Upholsterer",
+    "plural": "Upholsterers",
+    "keyword": "upholsterer invoice template",
+    "title": "Free Upholsterer Invoice Template | Free Invoice Maker",
+    "description": "Upholsterer invoice template with labor, fabric, foam and pickup and delivery as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Upholsterer invoice template with labor, fabric, foam and pickup and delivery as separate lines. Customize it, export a free PDF, no account needed.",
+      "Describe each piece, keep labor and fabric on separate lines, and credit any deposit already paid so the balance is clear."
+    ],
+    "items": [
+      {
+        "desc": "Reupholster dining chair, labor (chairs)",
+        "qty": 4,
+        "rate": 85
+      },
+      {
+        "desc": "Fabric, 54-inch width (yards)",
+        "qty": 6,
+        "rate": 28
+      },
+      {
+        "desc": "Foam and batting (set)",
+        "qty": 1,
+        "rate": 60
+      },
+      {
+        "desc": "Pickup and delivery (trip)",
+        "qty": 1,
+        "rate": 75
+      }
+    ],
+    "tips": [
+      "Describe each piece (for example 'wingback chair') so the invoice matches the quote.",
+      "List labor and fabric separately; fabric needs extra yardage for patterns.",
+      "Credit any deposit already paid as a negative line or note.",
+      "Show pickup and delivery as its own line.",
+      "Add sales tax only if it applies where you work; check local rules."
+    ],
+    "faq": [
+      {
+        "q": "Should fabric be on its own line?",
+        "a": "Many upholsterers list fabric separately from labor so the client can see both. If the client supplied the fabric, say so on the invoice."
+      },
+      {
+        "q": "How do I show a deposit?",
+        "a": "Note the deposit already received and show the remaining balance. Your quote should state when a deposit becomes non-refundable."
+      },
+      {
+        "q": "Can I charge for pickup and delivery?",
+        "a": "Many shops do, as a flat fee or by distance. List it as its own line and agree it up front."
+      }
+    ],
+    "payment_terms": "Balance due on pickup or delivery; otherwise within 14 days of the invoice date."
+  },
+  {
+    "slug": "event-dj",
+    "name": "Event DJ",
+    "plural": "Event DJs",
+    "keyword": "event dj invoice template",
+    "title": "Free Event DJ Invoice Template | Free Invoice Maker",
+    "description": "Event DJ invoice template with performance hours, overtime, equipment and travel as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Event DJ invoice template with performance hours, overtime, equipment and travel as separate lines. Customize it, export a free PDF, no account needed.",
+      "Put the event date and venue on the invoice, list the booked hours, overtime and travel separately, and credit the booking deposit."
+    ],
+    "items": [
+      {
+        "desc": "DJ performance, booked hours (hours)",
+        "qty": 4,
+        "rate": 150
+      },
+      {
+        "desc": "Overtime beyond booked hours (hours)",
+        "qty": 1,
+        "rate": 225
+      },
+      {
+        "desc": "Sound system and lighting package (package)",
+        "qty": 1,
+        "rate": 200
+      },
+      {
+        "desc": "Travel to venue (miles)",
+        "qty": 40,
+        "rate": 0.7
+      }
+    ],
+    "tips": [
+      "Include the event date, venue and booked start and end times.",
+      "State your overtime rate in the contract before the event.",
+      "List equipment as its own line if you charge for it.",
+      "Choose a flat travel fee or per-mile rate and stick to it.",
+      "Credit the booking deposit already paid; check local rules on tax."
+    ],
+    "faq": [
+      {
+        "q": "How should I bill overtime?",
+        "a": "Agree the overtime rate in advance, often a multiple of the normal hourly rate, then list the extra hours on their own line."
+      },
+      {
+        "q": "How do I show the booking deposit?",
+        "a": "Note the deposit received and subtract it, so the invoice shows the balance still owed."
+      },
+      {
+        "q": "Should travel be a flat fee or per mile?",
+        "a": "Either is common. Pick one method, list it as a separate line and mention it in your quote."
+      }
+    ],
+    "payment_terms": "Balance due before the event date, or within 7 days of the invoice date."
   }
 ]

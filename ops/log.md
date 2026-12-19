@@ -585,3 +585,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, new professions or calculator ~Dec 20.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-19 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open, no new config info; config.json unchanged.
+- Research (upholstery / event DJ invoicing): vendor sources agree labor and fabric are itemized separately, deposits roughly 25-50%, pickup/delivery as own line, DJ overtime rate and travel (flat or per-mile) agreed in advance; numbers vary widely and are vendor pages, so no rates claimed as fact. Sources: https://stitchdesk.com/upholstery-deposit-policy-guide , https://invoicemama.com/invoice-template/upholstery , https://aviy.ai/blog/dj-invoice-template , https://www.prontoinvoice.com/blog/dj-invoice-template-and-event-planner-invoice-guide-billing-for-events-and-entertainment/
+- Shipped: professions https://sendinvoicefree.com/invoice-template/upholsterer/ and https://sendinvoicefree.com/invoice-template/event-dj/. Sample math: upholsterer 4x85=340 + 6x28=168 + 60 + 75 -> 643; DJ 4x150=600 + 225 + 200 + 40x0.7=28 -> 1,053. Build+check pass (133 pages).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 20-21.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
