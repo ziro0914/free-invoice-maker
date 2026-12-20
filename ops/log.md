@@ -593,3 +593,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 20-21.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-20 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new owner info; config.json unchanged.
+- Research (billable hours needed / fixed vs hourly): sources agree hours needed = income goal / rate, spread over real working weeks after time off; non-billable allowances quoted ~15-30% (vendor figures, hedged in FAQ as 15-40% rough range); fixed-vs-hourly break-even = fixed price / rate, 10-20% scope buffers suggested (not used as facts). Sources: https://www.getharvest.com/calculators/billable-hours-calculator-for-freelancers , https://freelancercalculator.com/billable-hours-calculator/ , https://www.selfemployedcalculator.com/calculators/billable-hours-calculator , https://www.freelancemath.com/tools/hourly-vs-project-rate , https://scopeandbill.com/tools/fixed-price-calculator/
+- Shipped: calculator https://sendinvoicefree.com/tools/billable-hours-needed-calculator/ (cta -> rate-calculator $7, existing wording). Hand check: 80000/60=1,333.33 h; /46 weeks=28.99/wk; 46x40=1,840 h; x70%=1,288 h; x60=77,280; shortfall 2,720; 80000/1288=62.11/h; 1333.33/1840=72.5%. Build+check pass (134 pages).
+- Metrics: none.
+- Next: billable-hours guide linking it, estimate/quote mode, transcription pricing guide, professions sign painter / piano tuner.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
