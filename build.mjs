@@ -33,15 +33,34 @@ function write(rel, html) {
 }
 
 function analytics() {
-  let s = '';
+  if (!cfg.gaId && !cfg.adsenseClient) return '';
+  // Google Consent Mode v2 defaults must run before gtag config and before AdSense loads.
+  // Nothing is granted until the visitor clicks Accept in the cookie banner (see src/consent.js).
+  let s = `<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;
+(function(){var c='denied';try{if(localStorage.getItem('fim.consent.v1')==='granted')c='granted';}catch(e){}
+gtag('consent','default',{ad_storage:c,ad_user_data:c,ad_personalization:c,analytics_storage:c,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});})();
+gtag('js',new Date());</script>`;
   if (cfg.gaId) {
     s += `<script async src="https://www.googletagmanager.com/gtag/js?id=${cfg.gaId}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${cfg.gaId}');</script>`;
+<script>gtag('config','${cfg.gaId}');</script>`;
   }
   if (cfg.adsenseClient) {
     s += `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${cfg.adsenseClient}" crossorigin="anonymous"></script>`;
   }
   return s;
+}
+
+function consentBanner() {
+  return `<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent" hidden>
+  <div class="wrap">
+    <p>We use essential storage to run the invoice maker, and with your permission cookies for analytics and ads. See our <a href="${url('privacy/#cookies')}">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn primary" data-consent="granted">Accept</button>
+      <button type="button" class="btn" data-consent="denied">Decline</button>
+    </div>
+  </div>
+</div>`;
 }
 
 function productBox() {
@@ -83,11 +102,13 @@ ${analytics()}
 </div></header>
 <main>${body}</main>
 <footer class="site"><div class="wrap">
-  <p><a href="${url('')}">Invoice generator</a><a href="${url('invoice-templates/')}">Invoice templates</a><a href="${url('guides/')}">Guides</a><a href="${url('tools/')}">Free tools</a><a href="${url('shop/')}">Shop</a><a href="${url('tools/etsy-fee-calculator/')}">Etsy fee calculator</a><a href="${url('about/')}">About</a><a href="${url('privacy/')}">Privacy</a></p>
+  <p><a href="${url('')}">Invoice generator</a><a href="${url('invoice-templates/')}">Invoice templates</a><a href="${url('guides/')}">Guides</a><a href="${url('tools/')}">Free tools</a><a href="${url('shop/')}">Shop</a><a href="${url('tools/etsy-fee-calculator/')}">Etsy fee calculator</a><a href="${url('about/')}">About</a><a href="${url('contact/')}">Contact</a><a href="${url('privacy/')}">Privacy</a><a href="${url('terms/')}">Terms</a><a href="${url('privacy/#cookies')}" data-consent-open>Cookie settings</a></p>
   <p>© ${new Date().getFullYear()} Free Invoice Maker. Free forever, no sign-up. Your data stays in your browser. Not tax or legal advice.</p>
 </div></footer>
+${consentBanner()}
 ${tool ? `<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 <script src="${url('assets/app.js')}?v=${BUILD_DATE}" defer></script>` : ''}
+<script src="${url('assets/consent.js')}?v=${BUILD_DATE}" defer></script>
 </body>
 </html>
 `;
@@ -713,29 +734,79 @@ function buildShop() {
 }
 
 function buildStatic() {
+  // TODO(owner): set contactEmail in config.json to show a real email address on About/Contact/Privacy/Terms.
+  // Until then, Contact points to the public GitHub issues page.
+  const contactSentence = cfg.contactEmail
+    ? `Email us at <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>`
+    : `Open an issue at <a href="https://github.com/${esc(cfg.repo)}/issues" rel="noopener" target="_blank">github.com/${esc(cfg.repo)}/issues</a>`;
+  const githubIssues = `<a href="https://github.com/${esc(cfg.repo)}/issues" rel="noopener" target="_blank">github.com/${esc(cfg.repo)}/issues</a>`;
+
   write('about/index.html', layout({
     title: 'About | Free Invoice Maker', description: 'Free Invoice Maker is a free, private, browser-based invoice generator for freelancers and small businesses.', rel: 'about/',
     body: `<article class="wrap content"><h1>About Free Invoice Maker</h1>
-<p>Free Invoice Maker is a simple, free tool for freelancers, contractors and small businesses who need a professional invoice without signing up for accounting software.</p>
-<p>Everything runs in your browser. We do not have a database of your invoices — there is nothing to hack or sell. Your business details are remembered only on your own device.</p>
-<p>The site is supported by advertising and by partner links to tools we think are useful. That never affects the free generator.</p>
-<p>Contact: ${esc(cfg.contactEmail || 'via GitHub issues')}${cfg.contactEmail ? '' : ` at <a href="https://github.com/${esc(cfg.repo)}/issues">github.com/${esc(cfg.repo)}</a>`}.</p></article>`
+<p>Free Invoice Maker is a simple, free tool for freelancers, contractors and small businesses who need a professional invoice without signing up for accounting software. It is an independent project and is not affiliated with any of the accounting products mentioned on the site.</p>
+<p>Here you can make a PDF invoice in your browser, start from ${professions.length} profession-specific invoice templates, use free calculators for rates, taxes and late payments, and read practical guides on getting paid.</p>
+<p>Everything runs in your browser. We do not have a database of your invoices — there is nothing to lose or sell. Your business details are remembered only on your own device.</p>
+<p>The site is supported by advertising (including Google AdSense where shown), by partner and affiliate links to tools we think are useful, and by paid spreadsheet templates. That funding keeps the generator free and never affects what you can create. Some links are affiliate links; if you sign up through them we may earn a commission at no extra cost to you.</p>
+<p>We aim to keep guides and comparisons accurate and updated, based on published pricing and our own checks. Prices and offers change often, so confirm details on the provider's own site before buying.</p>
+<p>Contact: ${contactSentence}. See also our <a href="${url('privacy/')}">Privacy Policy</a> and <a href="${url('terms/')}">Terms of Use</a>.</p></article>`
+  }));
+  write('contact/index.html', layout({
+    title: 'Contact | Free Invoice Maker', description: 'How to contact Free Invoice Maker with questions, corrections, or advertising and partnership enquiries.', rel: 'contact/',
+    body: `<article class="wrap content"><h1>Contact</h1>
+<p>Have a question about Free Invoice Maker, found a mistake on a page, or want to suggest a new template or calculator? ${contactSentence}. We read every message and usually reply within a few business days.</p>
+<h2>What to include</h2><ul><li>The page URL or feature you are writing about</li><li>For a correction: the error and, if possible, a source</li><li>For business, advertising or partnership enquiries: a short description of what you have in mind</li></ul>
+<h2>Please don't send invoice data</h2><p>Invoices you create are never sent to us and we do not hold customer files. Please do not email personal or client information — if you need help with the generator, describe the field or step instead and we will point you to the relevant guide.</p>
+<h2>Other ways to reach us</h2><ul><li>Open an issue on GitHub: ${githubIssues}</li><li>Read our <a href="${url('about/')}">About page</a>, <a href="${url('privacy/')}">Privacy Policy</a> and <a href="${url('terms/')}">Terms of Use</a>.</li></ul></article>`
   }));
   write('privacy/index.html', layout({
-    title: 'Privacy Policy | Free Invoice Maker', description: 'Privacy policy for Free Invoice Maker.', rel: 'privacy/',
+    title: 'Privacy Policy | Free Invoice Maker', description: 'Privacy policy for Free Invoice Maker: what we store in your browser, cookies, Google Analytics 4, Google AdSense, affiliate links and your choices.', rel: 'privacy/',
     body: `<article class="wrap content"><h1>Privacy Policy</h1><p class="small">Last updated ${BUILD_DATE}</p>
-<h2>Invoice data</h2><p>Invoices are created entirely in your browser. Invoice content is never sent to our servers. Your business details, logo, currency, tax rate and next invoice number are stored in your browser's local storage so they can be reused; you can delete them at any time by clearing site data.</p>
-<h2>Analytics</h2><p>We may use Google Analytics to understand aggregate usage (pages visited, device type, approximate country). It uses cookies. You can opt out with the Google Analytics opt-out browser add-on.</p>
-<h2>Advertising</h2><p>Third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits. You can opt out of personalized advertising at <a href="https://www.google.com/settings/ads">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/">aboutads.info</a>. Where required (EEA, UK), a consent prompt is shown.</p>
-<h2>Affiliate links</h2><p>Some links are affiliate links. If you sign up through them we may earn a commission at no extra cost to you.</p>
-<h2>Contact</h2><p>${esc(cfg.contactEmail || `Open an issue at github.com/${cfg.repo}`)}</p></article>`
+<p>This policy explains what information Free Invoice Maker ("we", "us") uses when you visit sendinvoicefree.com (the "site") and the choices you have. The site is simple on purpose: you do not need an account, and we do not store the invoices you create.</p>
+<h2>Who we are</h2><p>The site is run by the independent developer behind Free Invoice Maker. For any privacy question, see our <a href="${url('contact/')}">Contact page</a>.</p>
+<h2>Invoice data you enter</h2><p>Invoices are created entirely in your browser. The business name, contact details, client details, line items, logo, currency, tax rate, notes and invoice number you type in are processed on your own device and are not sent to our servers. Your business details, logo, currency, tax rate and next invoice number are saved in your browser's local storage so the next invoice is faster. You can delete them at any time by clearing site data in your browser.</p>
+<h2>Hosting</h2><p>The site is a static website served by GitHub Pages (GitHub, Inc.). Like any web host, GitHub may record standard server log data such as your IP address, browser type, the pages requested and the time of the request for security and reliability. See GitHub's privacy statement for details.</p>
+<h2 id="cookies">Cookies and similar technologies</h2>
+<p>We store a small amount of data in your browser, and third-party services may set cookies when the relevant features are enabled:</p>
+<table><thead><tr><th>Name / provider</th><th>Purpose</th><th>Type</th></tr></thead><tbody>
+<tr><td>fim.v1 (this site)</td><td>Remembers your business details, logo, currency, tax rate and next invoice number so the generator is quicker next time. Essential for the tool to work as expected.</td><td>Local storage, your device only</td></tr>
+<tr><td>fim.consent.v1 (this site)</td><td>Remembers whether you clicked Accept or Decline in the cookie banner.</td><td>Local storage, your device only</td></tr>
+<tr><td>Google Analytics 4 (Google LLC)</td><td>Aggregate statistics such as pages visited, device type and approximate location, so we can see which pages are useful. Only enabled if you click Accept.</td><td>Third-party cookies</td></tr>
+<tr><td>Google AdSense and advertising partners (Google LLC and others)</td><td>To show ads and measure them, including personalised ads based on your visits to this and other websites where you have consented, and limited data for frequency capping and fraud prevention on non-personalised ads.</td><td>Third-party cookies</td></tr>
+</tbody></table>
+<p>We ask for your choice with a banner on your first visit. Non-essential storage is off by default (Google Consent Mode v2: <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code> and <code>analytics_storage</code> start as "denied") and is only turned on if you click <strong>Accept</strong>. Click <strong>Decline</strong> to keep it off; you can change your choice at any time with the <a href="${url('privacy/#cookies')}" data-consent-open>Cookie settings</a> link in the footer. Most browsers also let you block or delete cookies in their settings.</p>
+<h2>Google Analytics</h2><p>Where enabled with your consent, we use Google Analytics 4 to understand aggregate usage of the site (pages visited, device type, approximate country, referring site). Google Analytics sets cookies and processes this data on Google's behalf. You can also opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener" target="_blank">Google Analytics opt-out browser add-on</a>.</p>
+<h2>Advertising (Google AdSense)</h2><p>We may show ads through Google AdSense to keep the free tools free. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet. If you have declined non-essential cookies, we request non-personalised ads only and advertising storage is not granted.</p>
+<p>You can opt out of personalised advertising at <a href="https://www.google.com/settings/ads" rel="noopener" target="_blank">Google Ads Settings</a>, or opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">aboutads.info/choices</a> or <a href="https://www.youronlinechoices.eu/" rel="noopener" target="_blank">youronlinechoices.eu</a> (Europe). If you are in the EEA, UK or Switzerland, a consent prompt is shown before non-essential cookies are set, and you can withdraw consent at any time through Cookie settings.</p>
+<h2>Affiliate and partner links</h2><p>Some outbound links on this site are affiliate or partner links. If you sign up or buy through one of them, we may earn a commission at no extra cost to you. When you visit a third-party site, that provider may set its own cookies and process your data under its own privacy policy. Partner links are marked with rel="sponsored" in the page source.</p>
+<h2>Purchases</h2><p>Spreadsheet templates sold on this site are delivered through Gumroad, Inc. Gumroad handles checkout, payment and download. We do not receive or store your full card details; Gumroad's privacy policy and terms apply to the purchase.</p>
+<h2>Your rights and choices</h2><p>Depending on where you live, you may have rights to access, correct, delete or restrict processing of your personal data, and to object to certain processing. Because we do not hold an account or database of your invoices, most requests can be handled by clearing your browser storage and using the choices above. If you are in the EEA or UK, you also have the right to complain to your local data protection authority. If you are a California resident, we do not sell your personal information for money; you can opt out of the use of cookies for personalised advertising at the links above or by clicking Decline in our banner. To make a request, <a href="${url('contact/')}">contact us</a>.</p>
+<h2>Children</h2><p>The site is intended for business use and is not directed at children under 16. We do not knowingly collect personal information from children.</p>
+<h2>Data retention</h2><p>Invoice data stays in your browser until you clear it. Analytics and advertising data is retained by Google according to our account settings and Google's policies. Your cookie choice is stored in your browser until you clear site data.</p>
+<h2>Changes to this policy</h2><p>We may update this policy when the site's features or the law changes. The date at the top shows when it was last revised.</p>
+<h2>Contact</h2><p>Questions about this policy? ${contactSentence}.</p></article>`
+  }));
+  write('terms/index.html', layout({
+    title: 'Terms of Use | Free Invoice Maker', description: 'Terms of use for Free Invoice Maker: the free invoice generator, guides, calculators, advertising, affiliate links and paid spreadsheet templates.', rel: 'terms/',
+    body: `<article class="wrap content"><h1>Terms of Use</h1><p class="small">Last updated ${BUILD_DATE}</p>
+<p>These Terms of Use ("Terms") govern your use of sendinvoicefree.com (the "site"), including the free invoice generator, templates, guides, calculators and spreadsheet products. By using the site you agree to these Terms. If you do not agree, please do not use the site.</p>
+<h2>1. The free invoice generator</h2><p>The invoice generator and calculators are provided free of charge and run in your browser. We do not store the invoices you create. We try to keep the site available and accurate, but we do not guarantee that it will always be uninterrupted, error-free or fit for a particular purpose. You are responsible for keeping your own copies of any invoice you create.</p>
+<h2>2. No professional advice</h2><p>The templates, guides, calculators and examples on the site are general information only. They are not legal, tax, accounting or financial advice. Tax rules, invoicing requirements and payment terms differ by country, state and situation. You are responsible for the accuracy of the invoices you send and for complying with the laws that apply to you; check with a qualified professional where needed.</p>
+<h2>3. Acceptable use</h2><p>You agree not to use the site to break the law, to send fraudulent or misleading invoices, to interfere with the site's operation or security, or to attempt to access it in a way that harms the site or other users.</p>
+<h2>4. Content and intellectual property</h2><p>The site's design, text, guides, templates and code are owned by Free Invoice Maker or its licensors and are protected by copyright. You may use the templates and the generator to create invoices for your business without restriction, and you keep all rights to the content of your invoices. Please do not copy or republish large parts of the site's guides or templates without permission.</p>
+<h2>5. Ads, affiliate links and third-party services</h2><p>The site is supported by advertising (including Google AdSense where shown), partner links and paid templates. Some partner links are affiliate links, and we may earn a commission if you sign up or purchase through them at no extra cost to you. We are not responsible for the content, products, pricing or privacy practices of third-party sites, including advertisers and the software we compare. Your use of a third-party service is governed by that provider's own terms.</p>
+<h2>6. Paid spreadsheet templates</h2><p>Spreadsheet templates are sold through Gumroad, which handles payment and delivery. Prices, payment terms and refunds follow the product listing and Gumroad's terms. We are not responsible for Gumroad's availability or its payment processing.</p>
+<h2>7. Disclaimer and limitation of liability</h2><p>The site and its content are provided "as is" and "as available" without warranties of any kind, to the extent permitted by law. To the maximum extent permitted by law, we will not be liable for any indirect, incidental, special or consequential damages, or for any loss of profits, revenue, data or goodwill, arising from your use of the site or the information on it. Nothing in these Terms limits liability that cannot be limited by law.</p>
+<h2>8. Changes</h2><p>We may update these Terms from time to time. Changes take effect when posted on this page, and the date above shows the latest revision. Continued use of the site after a change means you accept the updated Terms.</p>
+<h2>9. Governing law</h2><p>These Terms are governed by the laws of the Republic of Korea, without regard to conflict of law rules. If any provision is found unenforceable, the remaining provisions stay in effect.</p>
+<h2>10. Contact</h2><p>Questions about these Terms? ${contactSentence}.</p></article>`
   }));
   write('404.html', layout({ title: 'Page not found | Free Invoice Maker', description: 'Page not found.', rel: '404.html',
     body: `<article class="wrap content"><h1>Page not found</h1><p><a href="${url('')}">Go to the free invoice generator →</a></p></article>` }));
 }
 
 function buildMeta() {
-  const pages = ['', 'invoice-templates/', 'guides/', 'tools/', 'shop/', 'tools/etsy-fee-calculator/', ...CALCS.map(c => `tools/${c.slug}/`), 'about/', 'privacy/',
+  const pages = ['', 'invoice-templates/', 'guides/', 'tools/', 'shop/', 'tools/etsy-fee-calculator/', ...CALCS.map(c => `tools/${c.slug}/`), 'about/', 'contact/', 'privacy/', 'terms/',
     ...professions.map(p => `invoice-template/${p.slug}/`), ...guides.map(g => `guides/${g.slug}/`)];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -750,6 +821,7 @@ ${pages.map(p => `<url><loc>${abs(p)}</loc><lastmod>${BUILD_DATE}</lastmod></url
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   fs.copyFileSync(path.join(ROOT, 'src/app.js'), path.join(OUT, 'assets/app.js'));
   fs.copyFileSync(path.join(ROOT, 'src/style.css'), path.join(OUT, 'assets/style.css'));
+  fs.copyFileSync(path.join(ROOT, 'src/consent.js'), path.join(OUT, 'assets/consent.js'));
   // static/ holds pre-generated files (e.g. Pinterest pin images from ops/make-pins.mjs)
   if (fs.existsSync(path.join(ROOT, 'static'))) fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true });
   return pages.length;

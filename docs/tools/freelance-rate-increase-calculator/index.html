@@ -15,8 +15,12 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M9 8h14M9 14h14M9 20h9' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/assets/style.css?v=2026-12-21">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much work can I lose after a rate increase before I earn less?","acceptedAnswer":{"@type":"Answer","text":"Your income stays level when the share of hours you lose equals 1 minus the old rate divided by the new rate. For example, going from 60 to 69 per hour (a 15% raise) breaks even at about 13.0% fewer hours: 100 hours at 60 is 6,000, and about 87 hours at 69 is also about 6,000. This assumes your costs do not change and that the lost hours are not replaced by other work."}},{"@type":"Question","name":"How much should I raise my freelance rate?","acceptedAnswer":{"@type":"Answer","text":"There is no single right figure. Guides from tool vendors often suggest modest yearly raises (10-15% is commonly quoted) with advance notice for existing clients, and a higher rate for new clients, but your market, niche and costs differ, so check what suits you. With 100 hours a month and a 15% raise, losing 5% of hours still leaves 69 x 95 = 6,555 against 6,000 today, about 555 more. The inputs are placeholders. This is a rough estimate, not financial advice."}}]}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCQQKEBJ2"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MQCQQKEBJ2');</script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;
+(function(){var c='denied';try{if(localStorage.getItem('fim.consent.v1')==='granted')c='granted';}catch(e){}
+gtag('consent','default',{ad_storage:c,ad_user_data:c,ad_personalization:c,analytics_storage:c,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});})();
+gtag('js',new Date());</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCQQKEBJ2"></script>
+<script>gtag('config','G-MQCQQKEBJ2');</script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -45,9 +49,19 @@ document.getElementById('calc').addEventListener('input',run);run();
 })();
 </script></main>
 <footer class="site"><div class="wrap">
-  <p><a href="/">Invoice generator</a><a href="/invoice-templates/">Invoice templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a><a href="/about/">About</a><a href="/privacy/">Privacy</a></p>
+  <p><a href="/">Invoice generator</a><a href="/invoice-templates/">Invoice templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/privacy/#cookies" data-consent-open>Cookie settings</a></p>
   <p>© 2026 Free Invoice Maker. Free forever, no sign-up. Your data stays in your browser. Not tax or legal advice.</p>
 </div></footer>
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent" hidden>
+  <div class="wrap">
+    <p>We use essential storage to run the invoice maker, and with your permission cookies for analytics and ads. See our <a href="/privacy/#cookies">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn primary" data-consent="granted">Accept</button>
+      <button type="button" class="btn" data-consent="denied">Decline</button>
+    </div>
+  </div>
+</div>
 
+<script src="/assets/consent.js?v=2026-12-21" defer></script>
 </body>
 </html>
