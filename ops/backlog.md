@@ -77,3 +77,4 @@
 - (2026-12-18) Done: rate-increase email guide. Ideas: estimate/quote mode; transcription pricing guide; calculator ~Dec 20; professions (e.g. sign painter, upholsterer, event DJ).
 - (2026-12-19) Done: professions upholsterer, event-dj. Ideas: estimate/quote mode; transcription pricing guide; calculator ~Dec 20-21; professions sign painter, piano tuner.
 - (2026-12-20) Done: billable hours needed calculator. Ideas: billable-hours-needed guide linking it; fixed-price vs hourly break-even calculator; estimate/quote mode; transcription pricing guide; professions sign painter, piano tuner.
+- (2026-12-21) Done: billable-hours-per-week guide. Ideas: estimate/quote mode; transcription pricing guide; professions sign painter, piano tuner; calculator ~Dec 23.

@@ -601,3 +601,11 @@
 - Metrics: none.
 - Next: billable-hours guide linking it, estimate/quote mode, transcription pricing guide, professions sign painter / piano tuner.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-21 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issues #1, #2 open, no new config info; config.json unchanged.
+- Research (realistic billable hours, fixed-price effective rate): sources (vendor blogs, rules of thumb) suggest ~20-30 billable hours per 40-hour week; fixed-price effective rate drifts from target by widely varying amounts, so none used as fact; ±20% estimate rule only mentioned as a rule of thumb. Sources: https://solohourly.com/guides/how-many-billable-hours-per-week-is-realistic , https://www.freeratesuite.com/guides/billable-hours-guide.html , https://pomlo.app/articles/effective-hourly-rate-fixed-price-work , https://solohourly.com/guides/fixed-vs-hourly-pricing
+- Shipped: guide https://sendinvoicefree.com/guides/how-many-billable-hours-per-week-freelancer/ (~1000 words, links billable-hours and rate-increase calculators). Math check: 80000/60=1,333; 1840x70%=1,288; gap 45h/2,720; 3000/65=46.15 (23% below 60). Build+check pass (135 pages).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, professions sign painter / piano tuner, calculator ~Dec 23.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
