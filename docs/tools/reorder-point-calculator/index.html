@@ -15,8 +15,12 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Cpath d='M9 8h14M9 14h14M9 20h9' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/assets/style.css?v=2026-12-21">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a reorder point?","acceptedAnswer":{"@type":"Answer","text":"The stock level that tells you to place a new order. It equals average daily sales × (supplier lead time + safety days). When stock falls to it, the new order arrives just before you run out."}},{"@type":"Question","name":"How much safety stock do I need?","acceptedAnswer":{"@type":"Answer","text":"A common start is one to two weeks of sales. Use more if your supplier is unreliable or sales swing a lot, less for slow or cheap items."}}]}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCQQKEBJ2"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MQCQQKEBJ2');</script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;
+(function(){var c='denied';try{if(localStorage.getItem('fim.consent.v1')==='granted')c='granted';}catch(e){}
+gtag('consent','default',{ad_storage:c,ad_user_data:c,ad_personalization:c,analytics_storage:c,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});})();
+gtag('js',new Date());</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCQQKEBJ2"></script>
+<script>gtag('config','G-MQCQQKEBJ2');</script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -45,9 +49,19 @@ document.getElementById('calc').addEventListener('input',run);run();
 })();
 </script></main>
 <footer class="site"><div class="wrap">
-  <p><a href="/">Invoice generator</a><a href="/invoice-templates/">Invoice templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a><a href="/about/">About</a><a href="/privacy/">Privacy</a></p>
+  <p><a href="/">Invoice generator</a><a href="/invoice-templates/">Invoice templates</a><a href="/guides/">Guides</a><a href="/tools/">Free tools</a><a href="/shop/">Shop</a><a href="/tools/etsy-fee-calculator/">Etsy fee calculator</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/privacy/#cookies" data-consent-open>Cookie settings</a></p>
   <p>© 2026 Free Invoice Maker. Free forever, no sign-up. Your data stays in your browser. Not tax or legal advice.</p>
 </div></footer>
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent" hidden>
+  <div class="wrap">
+    <p>We use essential storage to run the invoice maker, and with your permission cookies for analytics and ads. See our <a href="/privacy/#cookies">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn primary" data-consent="granted">Accept</button>
+      <button type="button" class="btn" data-consent="denied">Decline</button>
+    </div>
+  </div>
+</div>
 
+<script src="/assets/consent.js?v=2026-12-21" defer></script>
 </body>
 </html>
