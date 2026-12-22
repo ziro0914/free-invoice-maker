@@ -609,3 +609,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, professions sign painter / piano tuner, calculator ~Dec 23.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-22 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (1 comment, no new config info); config.json unchanged.
+- Research (piano tuner / sign painter invoicing): sources agree on itemizing tuning, pitch raise, repairs, travel (flat or per-mile, state where it starts), recording make/model/serial and a next-tuning date; sign invoices split design, labor, materials, install, with deposits ~25-50% credited on the final invoice (vendor pages; sample prices are illustrative only, not used as market rates). Sources: https://invoiceno.com/invoice/piano-tuner , https://www.billbooks.com/invoice-templates/piano-tuning-invoice-template , https://www.freeinvoicestemplate.com/2026/07/free-sign-painting-invoice-template.html , https://invoiceno.com/invoice/sign-maker , https://printerflo.com/templates/sign-shop-invoice/
+- Shipped: professions https://sendinvoicefree.com/invoice-template/piano-tuner/ and https://sendinvoicefree.com/invoice-template/sign-painter/. Sample math: piano 120+80+60+20x0.7=14 -> 274; sign 3x60=180 + 8x55=440 + 140 + 2x75=150 -> 910. Build+check pass (140 pages).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 23-24.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

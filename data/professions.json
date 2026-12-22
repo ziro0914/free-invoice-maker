@@ -3919,5 +3919,117 @@
       }
     ],
     "payment_terms": "Balance due before the event date, or within 7 days of the invoice date."
+  },
+  {
+    "slug": "piano-tuner",
+    "name": "Piano Tuner",
+    "plural": "Piano Tuners",
+    "keyword": "piano tuner invoice template",
+    "title": "Free Piano Tuner Invoice Template | Free Invoice Maker",
+    "description": "Piano Tuner invoice template with tuning, pitch raise, repairs and travel as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Piano Tuner invoice template with tuning, pitch raise, repairs and travel as separate lines. Customize it, export a free PDF, no account needed.",
+      "Note the piano's make, model and serial number, list each service on its own line, and suggest a next tuning date to bring the client back."
+    ],
+    "items": [
+      {
+        "desc": "Standard piano tuning (visit)",
+        "qty": 1,
+        "rate": 120
+      },
+      {
+        "desc": "Pitch raise, extra pass (service)",
+        "qty": 1,
+        "rate": 80
+      },
+      {
+        "desc": "Minor repair, parts and labor (service)",
+        "qty": 1,
+        "rate": 60
+      },
+      {
+        "desc": "Travel to client (miles)",
+        "qty": 20,
+        "rate": 0.7
+      }
+    ],
+    "tips": [
+      "Record the piano's make, model and serial number on the invoice.",
+      "List tuning, pitch raise, regulation and repairs as separate lines.",
+      "State where travel charges begin, or use a flat callout fee.",
+      "Add a recommended next tuning date to encourage repeat visits.",
+      "Check local rules on sales tax for service work."
+    ],
+    "faq": [
+      {
+        "q": "Should a pitch raise be a separate line?",
+        "a": "Many tuners list it separately because it takes extra passes. Explain the extra work in the quote before you start."
+      },
+      {
+        "q": "How do I charge for travel?",
+        "a": "Use a flat callout fee or a per-mile rate, put it on its own line and say in your terms where it starts."
+      },
+      {
+        "q": "What should I put on the invoice for repeat business?",
+        "a": "A short note with the piano details, work done and a suggested next tuning date helps clients keep a service history."
+      }
+    ],
+    "payment_terms": "Due on completion of the visit, or within 7 days of the invoice date."
+  },
+  {
+    "slug": "sign-painter",
+    "name": "Sign Painter",
+    "plural": "Sign Painters",
+    "keyword": "sign painter invoice template",
+    "title": "Free Sign Painter Invoice Template | Free Invoice Maker",
+    "description": "Sign Painter invoice template with design, painting labor, materials and installation as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Sign Painter invoice template with design, painting labor, materials and installation as separate lines. Customize it, export a free PDF, no account needed.",
+      "Show design, painting labor, materials and installation separately, put the install address on the invoice, and credit the deposit already paid."
+    ],
+    "items": [
+      {
+        "desc": "Design and layout (hours)",
+        "qty": 3,
+        "rate": 60
+      },
+      {
+        "desc": "Hand-lettering and painting labor (hours)",
+        "qty": 8,
+        "rate": 55
+      },
+      {
+        "desc": "Paint, primer and substrate materials (job)",
+        "qty": 1,
+        "rate": 140
+      },
+      {
+        "desc": "On-site installation (hours)",
+        "qty": 2,
+        "rate": 75
+      }
+    ],
+    "tips": [
+      "Describe the sign: size, material, colors and wording.",
+      "List design, painting labor, materials and installation separately.",
+      "Put the install address on the invoice if it differs from the billing address.",
+      "Credit the deposit you collected before starting work.",
+      "Note any permit fees or warranty terms; check local rules."
+    ],
+    "faq": [
+      {
+        "q": "How much deposit should I ask for?",
+        "a": "Sources suggest anything from about 25% to 50%, often half up front. Pick a percentage, put it in your quote and credit it on the final invoice."
+      },
+      {
+        "q": "Should design time be billed separately?",
+        "a": "Many sign painters do, especially when revisions are likely. List it as its own line and state how many revision rounds are included."
+      },
+      {
+        "q": "Who pays for permits?",
+        "a": "Agree this in advance. If you handle the permit, list the fee as a separate line and check local rules."
+      }
+    ],
+    "payment_terms": "50% deposit before work starts; balance due on installation or within 7 days of the invoice date."
   }
 ]
