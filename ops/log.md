@@ -617,3 +617,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 23-24.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-23 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (1 comment, no new config info); config.json unchanged.
+- Research (fixed vs hourly break-even): tools agree effective rate = price / actual hours and break-even hours = price / hourly rate; one example 3,200 over 40h = 80/h, break-even at 95/h ~33.7h; buffers of ~20% shown in vendor examples (only hedged 10-20% rule of thumb used). Sources: https://www.freelancemath.com/tools/hourly-vs-project-rate , https://101calculators.com/freelance-project-rate , https://www.ultimatefinancecalculator.com/calculators/flat-fee-vs-hourly-fee-comparison-calculator/ , https://github.com/clearbriefstudios/fixed-price-bid-risk
+- Shipped: calculator https://sendinvoicefree.com/tools/fixed-price-vs-hourly-break-even-calculator/ (cta -> rate-calculator $7, existing wording). Hand check: 3200/80=40h break-even; 3200/45=71.11/h; hourly 45x80=3,600, diff -400; 36x80=2,880, cushion 40/36-1=11.1%; 3200/36=88.89. Build+check pass (141 pages).
+- Metrics: none.
+- Next: fixed-vs-hourly guide linking it, estimate/quote mode, transcription pricing guide, professions.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
