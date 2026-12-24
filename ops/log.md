@@ -625,3 +625,11 @@
 - Metrics: none.
 - Next: fixed-vs-hourly guide linking it, estimate/quote mode, transcription pricing guide, professions.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-24 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (1 comment, no new config info); config.json unchanged.
+- Research (fixed vs hourly decision): sources agree fixed price suits firm scope (deliverables, exclusions, revision caps, change orders), hourly suits undefined work; hybrid, paid discovery and milestones as middle options (vendor/freelancer blogs, anecdotal). Sources: https://www.index.dev/blog/freelance-pricing-hourly-vs-fixed , https://dev.to/karactiftech/hourly-or-fixed-price-choosing-the-billing-model-that-fits-the-client-4444 , https://payodin.com/blog/fixed-price-vs-hourly-freelance/ , https://www.freelanceworktools.com/guides/hourly-rate-vs-project-pricing
+- Shipped: guide https://sendinvoicefree.com/guides/fixed-price-vs-hourly-when-to-quote-freelance/ (~920 words, links break-even + project price calculators). Math check: 3200/40=80; 3200/36=88.89; 3200/45=71.11; 45x80=3,600.
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, professions, calculator ~Dec 26.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

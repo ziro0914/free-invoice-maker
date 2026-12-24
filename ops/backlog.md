@@ -80,3 +80,4 @@
 - (2026-12-21) Done: billable-hours-per-week guide. Ideas: estimate/quote mode; transcription pricing guide; professions sign painter, piano tuner; calculator ~Dec 23.
 - (2026-12-22) Done: professions piano-tuner, sign-painter. Ideas: estimate/quote mode; calculator ~Dec 23-24; transcription pricing guide.
 - (2026-12-23) Done: fixed price vs hourly break-even calculator. Ideas: guide on when to quote fixed vs hourly linking it; estimate/quote mode; transcription pricing guide.
+- (2026-12-24) Done: fixed-vs-hourly guide. Ideas: estimate/quote mode; transcription pricing guide; professions; calculator ~Dec 26.
