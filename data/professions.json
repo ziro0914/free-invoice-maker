@@ -4031,5 +4031,117 @@
       }
     ],
     "payment_terms": "50% deposit before work starts; balance due on installation or within 7 days of the invoice date."
+  },
+  {
+    "slug": "chimney-sweep",
+    "name": "Chimney Sweep",
+    "plural": "Chimney Sweeps",
+    "keyword": "chimney sweep invoice template",
+    "title": "Free Chimney Sweep Invoice Template | Free Invoice Maker",
+    "description": "Chimney Sweep invoice template with the inspection level, cleaning and repairs as separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Chimney Sweep invoice template with the inspection level, cleaning and repairs as separate lines. Customize it, export a free PDF, no account needed.",
+      "Name the inspection level on its own line, list cleaning and any cap or repair work separately, and note what you found for the customer's records."
+    ],
+    "items": [
+      {
+        "desc": "Chimney sweeping and cleaning (flue)",
+        "qty": 1,
+        "rate": 200
+      },
+      {
+        "desc": "Chimney inspection (state level, e.g. Level 1)",
+        "qty": 1,
+        "rate": 100
+      },
+      {
+        "desc": "Chimney cap installation (part and labor)",
+        "qty": 1,
+        "rate": 250
+      },
+      {
+        "desc": "Debris and creosote disposal (job)",
+        "qty": 1,
+        "rate": 25
+      }
+    ],
+    "tips": [
+      "Put the address of the property and the type of appliance (fireplace, stove, insert) on the invoice.",
+      "List the inspection level and the cleaning as separate lines, even if you quote one price.",
+      "Note the condition you found (cap, crown, creosote buildup) and any recommended repairs.",
+      "List parts such as a cap or damper separately from labor.",
+      "Suggest a next-service date; check local codes and insurer requirements."
+    ],
+    "faq": [
+      {
+        "q": "Should inspection and cleaning be separate lines?",
+        "a": "Many guides recommend it, so the customer can see what was done and which inspection level applies. Even if you charge one combined price, naming both helps later reference."
+      },
+      {
+        "q": "What if I find a problem during the visit?",
+        "a": "Record what you found on the invoice, and quote repairs separately rather than adding them silently. Get the customer's approval before extra work."
+      },
+      {
+        "q": "What should I charge?",
+        "a": "Prices vary widely by region and job. Check your local market and put your own rates in the template."
+      }
+    ],
+    "payment_terms": "Due on completion of service or within 7 days of the invoice date."
+  },
+  {
+    "slug": "home-stager",
+    "name": "Home Stager",
+    "plural": "Home Stagers",
+    "keyword": "home stager invoice template",
+    "title": "Free Home Stager Invoice Template | Free Invoice Maker",
+    "description": "Home Stager invoice template with consultation, design, furniture rental and removal on separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Home Stager invoice template with consultation, design, furniture rental and removal on separate lines. Customize it, export a free PDF, no account needed.",
+      "Keep the service fee apart from furniture rental, show rental as quantity times monthly rate, and put the rental start date and term on the invoice."
+    ],
+    "items": [
+      {
+        "desc": "Initial staging consultation (up to 90 min)",
+        "qty": 1,
+        "rate": 250
+      },
+      {
+        "desc": "Design and installation (hours)",
+        "qty": 6,
+        "rate": 75
+      },
+      {
+        "desc": "Furniture rental per room (month)",
+        "qty": 3,
+        "rate": 800
+      },
+      {
+        "desc": "De-installation and removal (job)",
+        "qty": 1,
+        "rate": 300
+      }
+    ],
+    "tips": [
+      "List services (consultation, design, install, removal) separately from furniture rental, since they may be taxed differently; check local rules.",
+      "Show rentals as rooms x monthly rate and state the start date and minimum term.",
+      "State the extension rate if the home is still staged after the term.",
+      "Note who is responsible for damage or loss of rented items.",
+      "Include the property address and the agent or owner billed."
+    ],
+    "faq": [
+      {
+        "q": "Why separate services from rental?",
+        "a": "Some places may treat a design service and a furniture rental differently for sales tax. Separate lines keep your records clear; check local rules or ask an accountant."
+      },
+      {
+        "q": "How do I bill for an extension?",
+        "a": "State the extension rate (monthly or daily) in your terms and add a separate line on the invoice with the dates covered."
+      },
+      {
+        "q": "What should I charge?",
+        "a": "Rates vary a lot by market and property size. The numbers in the template are examples only."
+      }
+    ],
+    "payment_terms": "Consultation due at booking; installation and first month rental due before staging starts; extensions invoiced monthly, net 7."
   }
 ]

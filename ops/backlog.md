@@ -81,3 +81,4 @@
 - (2026-12-22) Done: professions piano-tuner, sign-painter. Ideas: estimate/quote mode; calculator ~Dec 23-24; transcription pricing guide.
 - (2026-12-23) Done: fixed price vs hourly break-even calculator. Ideas: guide on when to quote fixed vs hourly linking it; estimate/quote mode; transcription pricing guide.
 - (2026-12-24) Done: fixed-vs-hourly guide. Ideas: estimate/quote mode; transcription pricing guide; professions; calculator ~Dec 26.
+- (2026-12-25) Done: professions chimney-sweep, home-stager. Ideas: estimate/quote mode; transcription guide; calculator ~Dec 26-27; professions pest control, personal shopper.

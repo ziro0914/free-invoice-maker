@@ -633,3 +633,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, professions, calculator ~Dec 26.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-25 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (no new config info); config.json unchanged.
+- Research (chimney sweep / home staging invoicing): sources (vendor template pages) agree inspection level and cleaning are listed separately, cap/parts separate, prices vary widely (not used as market facts); staging invoices keep service fees apart from monthly furniture rental (rental start/term/extension rate stated), tax treatment may differ so hedged "check local rules". Sources: https://invoicequick.com/invoice-templates/chimney-sweep-invoice-template , https://www.waffleinvoice.com/blog/how-to-invoice-as-a-chimney-sweep , https://www.virtualstaging.art/articles/creating-home-staging-invoice , https://invoicequick.com/invoice-templates/home-staging-invoice-template , https://invoicequickly.com/templates/home-staging-invoice-template
+- Shipped: professions https://sendinvoicefree.com/invoice-template/chimney-sweep/ and https://sendinvoicefree.com/invoice-template/home-stager/. Sample math: chimney 200+100+250+25 -> 575; stager 250 + 6x75=450 + 3x800=2,400 + 300 -> 3,400. Build+check pass (144 pages).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 26-27.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
