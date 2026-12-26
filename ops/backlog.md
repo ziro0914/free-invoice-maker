@@ -82,3 +82,4 @@
 - (2026-12-23) Done: fixed price vs hourly break-even calculator. Ideas: guide on when to quote fixed vs hourly linking it; estimate/quote mode; transcription pricing guide.
 - (2026-12-24) Done: fixed-vs-hourly guide. Ideas: estimate/quote mode; transcription pricing guide; professions; calculator ~Dec 26.
 - (2026-12-25) Done: professions chimney-sweep, home-stager. Ideas: estimate/quote mode; transcription guide; calculator ~Dec 26-27; professions pest control, personal shopper.
+- (2026-12-26) Done: travel time & mileage charge calculator. Ideas: guide 'how to bill travel time' linking it; estimate/quote mode; transcription guide; professions pest control, personal shopper.

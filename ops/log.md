@@ -641,3 +641,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 26-27.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-26 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (1 comment, no new config info); config.json unchanged.
+- Research (travel time / mileage billing): sources (vendor blogs) agree travel is its own invoice line, agreed in writing beforehand, with full rate, reduced (often half) rate, capped hours or folded-in fee as options; IRS 2026 business mileage 72.5c, raised to 76c from July 1 (only referenced as "check irs.gov", placeholder 0.70 used). Sources: https://www.irs.gov/tax-professionals/standard-mileage-rates , https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents , https://dev.to/d3bd863b497b/how-much-to-charge-clients-for-travel-time-107 , https://www.invoala.com/blog/how-much-to-charge-clients-travel-time , https://docrove.com/guides/invoice-for-mileage
+- Shipped: calculator https://sendinvoicefree.com/tools/travel-time-mileage-charge-calculator/ (cta -> rate-calculator $7, existing wording). Hand check: 4x60/60=4h; 4x80x0.5=160; 4x30x0.70=84; total 244; per trip 61; full-rate time 320, waived 160; 244/1200=20.3%. Build+check pass (145 pages).
+- Metrics: none.
+- Next: travel-time billing guide linking it, estimate/quote mode, transcription guide, professions pest control / personal shopper.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
