@@ -649,3 +649,11 @@
 - Metrics: none.
 - Next: travel-time billing guide linking it, estimate/quote mode, transcription guide, professions pest control / personal shopper.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-27 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (no new config info); config.json unchanged.
+- Research (travel billing clauses): sources agree travel terms should be in the quote/contract before the trip; options are full, half rate, capped; expenses itemized separately; define start point. Samples are templates/blogs, not legal advice. Sources: https://www.invoala.com/blog/how-much-to-charge-clients-travel-time , https://www.stefanpalios.com/blog/9-freelance-contract-clauses-that-keep-you-protected-and-paid-on-time , https://www.lawinsider.com/clause/billing-for-travel-time
+- Shipped: guide https://sendinvoicefree.com/guides/how-to-bill-clients-for-travel-time-and-mileage/ (~975 words, links travel calculator, HVAC + locksmith templates). Math check: 4x80min=5.33h x45=240; 200mi x0.70=140; total 380 (95/trip); full rate 480. Build+check pass.
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, professions pest control / personal shopper, calculator ~Dec 29.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
