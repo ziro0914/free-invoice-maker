@@ -657,3 +657,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, professions pest control / personal shopper, calculator ~Dec 29.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-28 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (no new config info); config.json unchanged.
+- Research (pest control / personal shopper invoicing): sources (vendor templates) agree on naming plan + visit number, one visit per line, add-ons separate, callbacks as zero-charge lines; personal shopper templates separate styling fees, product cost, delivery, rush fees; one fee model per client. Sample prices vary, used as examples only. Sources: https://www.getjobber.com/free-tools/invoice-generator/pest-control/ , https://billia.app/invoice-template/pest-control/ , https://invoiceflint.com/invoice-templates/pest-control , https://www.freeinvoicestemplate.com/2026/06/free-personal-shopper-invoice-template.html , https://fileit.com/esign-templates/personal-shopper-agreement
+- Shipped: professions https://sendinvoicefree.com/invoice-template/pest-control/ and https://sendinvoicefree.com/invoice-template/personal-shopper/. Sample math: pest 85+140+110+4x15=60 -> 395; shopper 90+3x75=225+420+25 -> 760. Build+check pass (148 pages).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 29.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

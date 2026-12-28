@@ -4143,5 +4143,117 @@
       }
     ],
     "payment_terms": "Consultation due at booking; installation and first month rental due before staging starts; extensions invoiced monthly, net 7."
+  },
+  {
+    "slug": "pest-control",
+    "name": "Pest Control Technician",
+    "plural": "Pest Control Technicians",
+    "keyword": "pest control invoice template",
+    "title": "Free Pest Control Invoice Template | Free Invoice Maker",
+    "description": "Pest control invoice template with inspection, treatment, plan visits and add-on work on separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Pest control invoice template with inspection, treatment, plan visits and add-on work on separate lines. Customize it, export a free PDF, no account needed.",
+      "Name the service plan and the visit number, keep one-time treatments apart from recurring plan visits, and list add-on work such as bait stations or exclusion on their own lines."
+    ],
+    "items": [
+      {
+        "desc": "Initial inspection (visit)",
+        "qty": 1,
+        "rate": 85
+      },
+      {
+        "desc": "Perimeter treatment (visit)",
+        "qty": 1,
+        "rate": 140
+      },
+      {
+        "desc": "Quarterly plan service, visit 2 of 4",
+        "qty": 1,
+        "rate": 110
+      },
+      {
+        "desc": "Bait stations installed (each)",
+        "qty": 4,
+        "rate": 15
+      }
+    ],
+    "tips": [
+      "Name the plan and the visit number (for example 'visit 2 of 4') so the client sees what each charge covers.",
+      "Keep one-time treatments separate from recurring plan visits.",
+      "Note the re-service or callback terms between scheduled visits.",
+      "Where your area requires it, list your license number; check local rules.",
+      "State the next scheduled visit date on the invoice."
+    ],
+    "faq": [
+      {
+        "q": "Should I invoice per visit or per quarter?",
+        "a": "Both are common. Per visit is simpler to track; one line per quarter reduces paperwork. Pick one and state it in your service agreement."
+      },
+      {
+        "q": "What should I put for callbacks?",
+        "a": "List a zero-charge re-service line if your plan includes callbacks, so the client sees the work was covered. State the conditions in your terms."
+      },
+      {
+        "q": "What should I charge?",
+        "a": "Prices vary by region, pest type and property size. The numbers in the template are examples only."
+      }
+    ],
+    "payment_terms": "One-time treatments due on completion; plan visits invoiced per visit or quarterly, net 14."
+  },
+  {
+    "slug": "personal-shopper",
+    "name": "Personal Shopper",
+    "plural": "Personal Shoppers",
+    "keyword": "personal shopper invoice template",
+    "title": "Free Personal Shopper Invoice Template | Free Invoice Maker",
+    "description": "Personal shopper invoice template with consultation, shopping hours, purchases at cost and delivery on separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Personal shopper invoice template with consultation, shopping hours, purchases at cost and delivery on separate lines. Customize it, export a free PDF, no account needed.",
+      "Keep your service fee separate from the cost of items you buy for the client, and attach receipts so the client can see what was spent."
+    ],
+    "items": [
+      {
+        "desc": "Style consultation (hours)",
+        "qty": 1,
+        "rate": 90
+      },
+      {
+        "desc": "Shopping time (hours)",
+        "qty": 3,
+        "rate": 75
+      },
+      {
+        "desc": "Items purchased for client, at cost (see receipts)",
+        "qty": 1,
+        "rate": 420
+      },
+      {
+        "desc": "Delivery (job)",
+        "qty": 1,
+        "rate": 25
+      }
+    ],
+    "tips": [
+      "Show purchases at cost as their own line and attach receipts.",
+      "Choose one fee model per client (hourly, package or commission) and state it in writing.",
+      "If a styling fee is credited against purchases, show the credit as its own line.",
+      "List rush or same-day fees separately.",
+      "State your return and exchange policy on the invoice."
+    ],
+    "faq": [
+      {
+        "q": "Should purchases appear on my invoice?",
+        "a": "If you pay for items on the client's behalf, list them at cost with receipts, separate from your fee. Tax treatment can differ, so check local rules."
+      },
+      {
+        "q": "Hourly fee or commission?",
+        "a": "Both are used. Hourly is easy to bill; commission depends on retailer arrangements. Agree on one in writing before you start."
+      },
+      {
+        "q": "What should I charge?",
+        "a": "Rates vary a lot by market and experience. The numbers in the template are examples only."
+      }
+    ],
+    "payment_terms": "Consultation due at booking; purchases reimbursed on receipt of invoice; fees net 7."
   }
 ]
