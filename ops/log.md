@@ -665,3 +665,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, calculator ~Dec 29.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-29 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (no new config info); config.json unchanged.
+- Research (invoice discount/tax/deposit order): tools commonly apply discount to subtotal, then tax to the discounted amount, then subtract deposit; a deposit calculator example is 750 deposit / 1,750 balance on 2,500; one vendor suggests 25-50% deposits (vendor opinion, hedged). No authoritative standard for ordering found. Sources: https://www.invoicemyclients.com/tools/deposit-calculator , https://invoicetools.com/invoice-calculator/ , https://calcaholic.com/invoice-calculator/ , https://netduecalculator.com/
+- Shipped: calculator https://sendinvoicefree.com/tools/invoice-deposit-balance-due-calculator/ (cta -> freelancer-kit $12, existing wording). Hand check: 2500x10%=250 -> 2250; tax 8% = 180 -> 2430; +100 expenses = 2530; deposit 30% = 759; balance 1771. Build+check pass (149 pages).
+- Metrics: none.
+- Next: guide on deposit/balance invoicing order linking it, estimate/quote mode, transcription pricing guide, professions mobile detailer / handyman.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.

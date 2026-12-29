@@ -85,3 +85,4 @@
 - (2026-12-26) Done: travel time & mileage charge calculator. Ideas: guide 'how to bill travel time' linking it; estimate/quote mode; transcription guide; professions pest control, personal shopper.
 - (2026-12-27) Done: travel-time billing guide. Ideas: estimate/quote mode; transcription guide; professions pest control, personal shopper; calculator ~Dec 29.
 - (2026-12-28) Done: professions pest-control, personal-shopper. Ideas: estimate/quote mode; transcription guide; calculator ~Dec 29; professions mobile detailer, handyman.
+- (2026-12-29) Done: invoice deposit & balance due calculator. Ideas: estimate/quote mode; transcription guide; professions mobile detailer, handyman.
