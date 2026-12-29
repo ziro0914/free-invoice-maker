@@ -36,5 +36,36 @@ const sitemap = fs.existsSync(path.join(ROOT, 'docs/sitemap.xml')) ? fs.readFile
 for (const p of ['about/', 'contact/', 'privacy/', 'terms/'])
   if (!sitemap.includes(`/${p}</loc>`)) fail.push(`sitemap: missing ${p}`);
 
+// AdSense re-review guard (2026-12-30): noindex,follow pages stay out of sitemap.xml, every sitemap
+// URL is indexable, ads.txt / AdSense head script stay in place, and no internal link is broken.
+const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
+const site = cfg.siteUrl.replace(/\/$/, '') + cfg.base;
+const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+const locSet = new Set(locs);
+const NOINDEX = 'name="robots" content="noindex,follow"';
+const htmlFiles = fs.readdirSync(path.join(ROOT, 'docs'), { recursive: true }).filter(f => f.endsWith('.html')).map(f => String(f).replaceAll('\\', '/'));
+let noindexPages = 0;
+for (const rel of htmlFiles) {
+  const src = fs.readFileSync(path.join(ROOT, 'docs', rel), 'utf8');
+  const pageRel = rel === '404.html' ? '404.html' : rel.replace(/index\.html$/, '');
+  const isNoindex = src.includes(NOINDEX);
+  if (isNoindex) {
+    noindexPages++;
+    if (locSet.has(site + pageRel)) fail.push(`sitemap lists noindex page: ${pageRel}`);
+  } else if (!rel.startsWith('pins/') && rel !== '404.html' && !locSet.has(site + pageRel)) {
+    fail.push(`indexable page missing from sitemap: ${pageRel}`);
+  }
+  for (const m of src.matchAll(/href="(\/[^"#?]*)"/g)) {
+    const target = path.join(ROOT, 'docs', m[1]);
+    if (!fs.existsSync(target) && !fs.existsSync(path.join(target, 'index.html'))) fail.push(`broken internal link in ${rel}: ${m[1]}`);
+  }
+}
+if (noindexPages === 0) fail.push('expected noindex,follow profession templates but found none');
+if (cfg.adsenseClient && !home.includes(`adsbygoogle.js?client=${cfg.adsenseClient}`)) fail.push('index.html: missing AdSense head script');
+if (cfg.adsTxt) {
+  const adsTxt = fs.existsSync(path.join(ROOT, 'docs/ads.txt')) ? fs.readFileSync(path.join(ROOT, 'docs/ads.txt'), 'utf8').trim() : '';
+  if (adsTxt !== cfg.adsTxt.trim()) fail.push('ads.txt: content does not match config.adsTxt');
+}
+
 if (fail.length) { console.error('CHECK FAILED\n' + fail.join('\n')); process.exit(1); }
-console.log(`check ok: ${profs.length} professions`);
+console.log(`check ok: ${profs.length} professions, ${locs.length} sitemap URLs, ${noindexPages} noindex,follow pages`);

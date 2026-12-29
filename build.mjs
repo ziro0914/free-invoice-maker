@@ -75,7 +75,7 @@ function partnerBox(context) {
   return `<aside class="partner"><strong>${esc(p.headline)}</strong> ${esc(p.text)} <a href="${esc(p.url)}" rel="sponsored noopener" target="_blank">${esc(p.cta)} →</a></aside>`;
 }
 
-function layout({ title, description, rel, body, jsonld = [], tool = false }) {
+function layout({ title, description, rel, body, jsonld = [], tool = false, noindex = false }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -83,7 +83,7 @@ function layout({ title, description, rel, body, jsonld = [], tool = false }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${abs(rel)}">
+${noindex ? '<meta name="robots" content="noindex,follow">\n' : ''}<link rel="canonical" href="${abs(rel)}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
@@ -180,6 +180,20 @@ const faqHtml = faq => `<h2>FAQ</h2><div class="faq">${faq.map(f => `<details><s
 const profLinks = (exclude) => `<ul class="links">${professions.filter(p => p.slug !== exclude)
   .map(p => `<li><a href="${url(`invoice-template/${p.slug}/`)}">${esc(p.name)} invoice template</a></li>`).join('')}</ul>`;
 
+// AdSense "low value content" cleanup (2026-12-30).
+// The profession templates are generated from one layout (~300 words each), so only a small
+// curated set stays indexable: the deepest pages and the ones the guides actually link to.
+// Every other template page stays live for visitors (and is still followed) but gets
+// <meta name="robots" content="noindex,follow"> and is left out of sitemap.xml.
+// Professions added by later daily runs default to noindex unless listed here.
+const INDEXED_TEMPLATES = new Set([
+  'freelance-writer', 'graphic-designer', 'web-developer', 'consultant',
+  'contractor', 'photographer', 'videographer', 'virtual-assistant',
+]);
+const isIndexableTemplate = slug => INDEXED_TEMPLATES.has(slug);
+const indexedProfLinks = (exclude) => `<ul class="links">${professions.filter(p => isIndexableTemplate(p.slug) && p.slug !== exclude)
+  .map(p => `<li><a href="${url(`invoice-template/${p.slug}/`)}">${esc(p.name)} invoice template</a></li>`).join('')}</ul>`;
+
 const HOME_FAQ = [
   { q: 'Is this invoice generator really free?', a: 'Yes. There is no sign-up, no watermark and no limit on invoices. The tool runs in your browser, so we never see or store your invoices. The site is supported by ads and partner links.' },
   { q: 'Where is my data stored?', a: 'Your business details, logo and next invoice number are saved in your own browser (local storage) so the next invoice is faster. Client details and line items are never uploaded anywhere. Clearing your browser data removes them.' },
@@ -208,7 +222,8 @@ ${toolHtml()}
   </ol>
   <h2>Invoice templates by profession</h2>
   <p>Start from a template pre-filled with typical line items and payment terms for your trade:</p>
-  ${profLinks()}
+  ${indexedProfLinks()}
+  <p><a href="${url('invoice-templates/')}">Browse all ${professions.length} invoice templates →</a></p>
   ${guides.length ? `<h2>Latest guides</h2><ul>${guides.slice(0, 6).map(g => `<li><a href="${url(`guides/${g.slug}/`)}">${esc(g.title)}</a></li>`).join('')}</ul>` : ''}
   ${faqHtml(HOME_FAQ)}
 </article>`;
@@ -240,10 +255,11 @@ ${toolHtml()}
   <p class="small">Rates shown are examples only — edit them to match your pricing.</p>
   ${faqHtml(p.faq)}
   <h2>More invoice templates</h2>
-  ${profLinks(p.slug)}
+  ${indexedProfLinks(p.slug)}
+  <p><a href="${url('invoice-templates/')}">See all invoice templates →</a></p>
 </article>`;
   write(rel + 'index.html', layout({
-    title: p.title, description: p.description, rel, body, tool: true,
+    title: p.title, description: p.description, rel, body, tool: true, noindex: !isIndexableTemplate(p.slug),
     jsonld: [appJsonld(`${p.name} Invoice Generator`, rel), faqJsonld(p.faq), {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Invoice templates', item: abs('invoice-templates/') },
@@ -278,7 +294,7 @@ function buildGuides() {
     write(grel + 'index.html', layout({
       title: g.title + ' | Free Invoice Maker', description: g.description, rel: grel,
       jsonld: [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, datePublished: g.date, dateModified: g.updated || g.date, description: g.description }],
-      body: `<article class="wrap content"><p class="small"><a href="${url('guides/')}">Guides</a> · ${esc(g.date)}</p>
+      body: `<article class="wrap content"><p class="small"><a href="${url('guides/')}">Guides</a> · ${esc(g.date)}${g.updated ? ` · Updated ${esc(g.updated)}` : ''}</p>
 <h1>${esc(g.title)}</h1>${g.html}
 ${productBox()}
 ${partnerBox(g.slug)}
@@ -779,19 +795,24 @@ function buildStatic() {
 
   write('about/index.html', layout({
     title: 'About | Free Invoice Maker', description: 'Free Invoice Maker is a free, private, browser-based invoice generator for freelancers and small businesses.', rel: 'about/',
-    body: `<article class="wrap content"><h1>About Free Invoice Maker</h1>
+    body: `<article class="wrap content"><h1>About Free Invoice Maker</h1><p class="small">Last updated ${BUILD_DATE}</p>
 <p>Free Invoice Maker is a simple, free tool for freelancers, contractors and small businesses who need a professional invoice without signing up for accounting software. It is an independent project and is not affiliated with any of the accounting products mentioned on the site.</p>
 <p>Here you can make a PDF invoice in your browser, start from ${professions.length} profession-specific invoice templates, use free calculators for rates, taxes and late payments, and read practical guides on getting paid.</p>
 <p>Everything runs in your browser. We do not have a database of your invoices — there is nothing to lose or sell. Your business details are remembered only on your own device.</p>
-<p>The site is supported by advertising (including Google AdSense where shown), by partner and affiliate links to tools we think are useful, and by paid spreadsheet templates. That funding keeps the generator free and never affects what you can create. Some links are affiliate links; if you sign up through them we may earn a commission at no extra cost to you.</p>
+<h2>Who runs this site</h2>
+<p>Free Invoice Maker is run by one independent developer based in the Republic of Korea. There is no company or team behind it, and we do not publish paid guest posts or paid reviews.</p>
+<h2>How we keep content up to date</h2>
+<p>Each guide shows the date it was first published, and the date it was last revised when it has been updated. When tax rules, payment terms or software pricing change, we revise the existing guide instead of publishing a new one. Calculators use the formulas stated on each page and published fee schedules, and we review them when the underlying rates change.</p>
 <p>We aim to keep guides and comparisons accurate and updated, based on published pricing and our own checks. Prices and offers change often, so confirm details on the provider's own site before buying.</p>
+<p>The site is supported by advertising (including Google AdSense where shown), by partner and affiliate links to tools we think are useful, and by paid spreadsheet templates. That funding keeps the generator free and never affects what you can create. Some links are affiliate links; if you sign up through them we may earn a commission at no extra cost to you.</p>
 <p>Contact: ${contactSentence}. See also our <a href="${url('privacy/')}">Privacy Policy</a> and <a href="${url('terms/')}">Terms of Use</a>.</p></article>`
   }));
   write('contact/index.html', layout({
     title: 'Contact | Free Invoice Maker', description: 'How to contact Free Invoice Maker with questions, corrections, or advertising and partnership enquiries.', rel: 'contact/',
-    body: `<article class="wrap content"><h1>Contact</h1>
+    body: `<article class="wrap content"><h1>Contact</h1><p class="small">Last updated ${BUILD_DATE}</p>
 <p>Have a question about Free Invoice Maker, found a mistake on a page, or want to suggest a new template or calculator? ${contactSentence}. We read every message and usually reply within a few business days.</p>
 <h2>What to include</h2><ul><li>The page URL or feature you are writing about</li><li>For a correction: the error and, if possible, a source</li><li>For business, advertising or partnership enquiries: a short description of what you have in mind</li></ul>
+<h2>Corrections</h2><p>If you spot an error in a guide or calculator, send us the page URL and what looks wrong. We check it against the original source and fix the page. When a correction changes the advice, we also update the revision date shown at the top of the guide.</p>
 <h2>Please don't send invoice data</h2><p>Invoices you create are never sent to us and we do not hold customer files. Please do not email personal or client information — if you need help with the generator, describe the field or step instead and we will point you to the relevant guide.</p>
 <h2>Other ways to reach us</h2><ul><li>Open an issue on GitHub: ${githubIssues}</li><li>Read our <a href="${url('about/')}">About page</a>, <a href="${url('privacy/')}">Privacy Policy</a> and <a href="${url('terms/')}">Terms of Use</a>.</li></ul></article>`
   }));
@@ -799,7 +820,7 @@ function buildStatic() {
     title: 'Privacy Policy | Free Invoice Maker', description: 'Privacy policy for Free Invoice Maker: what we store in your browser, cookies, Google Analytics 4, Google AdSense, affiliate links and your choices.', rel: 'privacy/',
     body: `<article class="wrap content"><h1>Privacy Policy</h1><p class="small">Last updated ${BUILD_DATE}</p>
 <p>This policy explains what information Free Invoice Maker ("we", "us") uses when you visit sendinvoicefree.com (the "site") and the choices you have. The site is simple on purpose: you do not need an account, and we do not store the invoices you create.</p>
-<h2>Who we are</h2><p>The site is run by the independent developer behind Free Invoice Maker. For any privacy question, see our <a href="${url('contact/')}">Contact page</a>.</p>
+<h2>Who we are</h2><p>The site is run by the independent developer behind Free Invoice Maker, based in the Republic of Korea. For any privacy question, see our <a href="${url('contact/')}">Contact page</a>.</p>
 <h2>Invoice data you enter</h2><p>Invoices are created entirely in your browser. The business name, contact details, client details, line items, logo, currency, tax rate, notes and invoice number you type in are processed on your own device and are not sent to our servers. Your business details, logo, currency, tax rate and next invoice number are saved in your browser's local storage so the next invoice is faster. You can delete them at any time by clearing site data in your browser.</p>
 <h2>Hosting</h2><p>The site is a static website served by GitHub Pages (GitHub, Inc.). Like any web host, GitHub may record standard server log data such as your IP address, browser type, the pages requested and the time of the request for security and reliability. See GitHub's privacy statement for details.</p>
 <h2 id="cookies">Cookies and similar technologies</h2>
@@ -842,8 +863,9 @@ function buildStatic() {
 }
 
 function buildMeta() {
+  // noindex,follow pages (profession templates outside INDEXED_TEMPLATES) are kept out of the sitemap.
   const pages = ['', 'invoice-templates/', 'guides/', 'tools/', 'shop/', 'tools/etsy-fee-calculator/', ...CALCS.map(c => `tools/${c.slug}/`), 'about/', 'contact/', 'privacy/', 'terms/',
-    ...professions.map(p => `invoice-template/${p.slug}/`), ...guides.map(g => `guides/${g.slug}/`)];
+    ...professions.filter(p => isIndexableTemplate(p.slug)).map(p => `invoice-template/${p.slug}/`), ...guides.map(g => `guides/${g.slug}/`)];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map(p => `<url><loc>${abs(p)}</loc><lastmod>${BUILD_DATE}</lastmod></url>`).join('\n')}
