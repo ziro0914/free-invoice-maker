@@ -673,3 +673,11 @@
 - Metrics: none.
 - Next: guide on deposit/balance invoicing order linking it, estimate/quote mode, transcription pricing guide, professions mobile detailer / handyman.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-30 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (no new config info); config.json unchanged.
+- Research (deposit on final invoice): vendor help pages/forums agree the final invoice should show total, deposit applied as its own line, then balance due; log the deposit before generating the final invoice; common mistake is tax computed only on the balance; tax on deposits varies by jurisdiction (hedged, no authority source found). Sources: https://help.synkedup.com/en/articles/15122207-where-does-my-customer-s-deposit-show-up-and-where-it-doesn-t , https://community.shopify.com/t/sales-tax-after-previous-deposit-collected/330896 , https://support.taxcloud.com/article/317-managing-invoices-with-multiple-payments-in-quickbooks-real-time-integration , https://www.sumup.com/en-us/invoices/invoicing-essentials/how-to-invoice-with-a-deposit/
+- Shipped: guide https://sendinvoicefree.com/guides/how-to-show-deposit-on-final-invoice/ (~960 words, links deposit calculator, numbering, net-30 and deposit guides). Math check: 2500x10%=250 -> 2250; tax 180; +100 = 2530; deposit 30% = 759; balance 1771. Build+check pass.
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, professions mobile detailer / handyman, calculator ~Dec 31-Jan 1.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
