@@ -4255,5 +4255,117 @@
       }
     ],
     "payment_terms": "Consultation due at booking; purchases reimbursed on receipt of invoice; fees net 7."
+  },
+  {
+    "slug": "junk-removal",
+    "name": "Junk Removal Service",
+    "plural": "Junk Removal Services",
+    "keyword": "junk removal invoice template",
+    "title": "Free Junk Removal Invoice Template | Free Invoice Maker",
+    "description": "Junk removal invoice template with load size, heavy item fees, disposal and labor on separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Junk removal invoice template with load size, heavy item fees, disposal and labor on separate lines. Customize it, export a free PDF, no account needed.",
+      "Describe what was removed and how the price was set (by load size, volume or item) so the client can match the invoice to the quote."
+    ],
+    "items": [
+      {
+        "desc": "Truck load, 1/2 load (volume-based)",
+        "qty": 1,
+        "rate": 280
+      },
+      {
+        "desc": "Heavy item fee (e.g. appliance)",
+        "qty": 2,
+        "rate": 35
+      },
+      {
+        "desc": "Disposal / dump fees (at cost, receipt available)",
+        "qty": 1,
+        "rate": 45
+      },
+      {
+        "desc": "Extra labor, stairs or carry-out (hours)",
+        "qty": 1,
+        "rate": 60
+      }
+    ],
+    "tips": [
+      "State how you price: by load size, volume or per item, and match the quote.",
+      "List heavy, bulky or special-handling items on their own lines.",
+      "Show disposal or dump fees separately and keep receipts.",
+      "Note any items you could not take (hazardous materials, for example).",
+      "Check local rules on disposal, licensing and tax."
+    ],
+    "faq": [
+      {
+        "q": "Should dump fees be a separate line?",
+        "a": "Many haulers show them separately so the client can see disposal cost apart from labor. Check local rules on how they are taxed."
+      },
+      {
+        "q": "How do I price a load?",
+        "a": "Common approaches are by truck fraction, cubic yards or item. Pick one, put it on the quote and use the same wording on the invoice."
+      },
+      {
+        "q": "What should I charge?",
+        "a": "Prices vary a lot by region and material. The numbers in the template are examples only."
+      }
+    ],
+    "payment_terms": "Due on completion of removal; estimate confirmed before pickup."
+  },
+  {
+    "slug": "mobile-detailer",
+    "name": "Mobile Detailer",
+    "plural": "Mobile Detailers",
+    "keyword": "mobile detailer invoice template",
+    "title": "Free Mobile Detailer Invoice Template | Free Invoice Maker",
+    "description": "Mobile detailer invoice template with package, add-ons, vehicle size surcharge and travel fee on separate lines. Customize it, export a free PDF, no account needed.",
+    "intro": [
+      "Mobile detailer invoice template with package, add-ons, vehicle size surcharge and travel fee on separate lines. Customize it, export a free PDF, no account needed.",
+      "List the package, each add-on and the travel fee on their own lines so clients can see what they chose and what the visit included."
+    ],
+    "items": [
+      {
+        "desc": "Full interior and exterior detail (package)",
+        "qty": 1,
+        "rate": 220
+      },
+      {
+        "desc": "Pet hair removal (add-on)",
+        "qty": 1,
+        "rate": 40
+      },
+      {
+        "desc": "Large vehicle surcharge (SUV/truck)",
+        "qty": 1,
+        "rate": 30
+      },
+      {
+        "desc": "Mobile travel fee (job)",
+        "qty": 1,
+        "rate": 25
+      }
+    ],
+    "tips": [
+      "Name the package and keep add-ons as separate lines.",
+      "Show the travel fee on its own line, or note that it is waived inside your service area.",
+      "State the vehicle size tier used for the price.",
+      "Note any water or power the client provided.",
+      "Add your reschedule or weather policy to the invoice terms."
+    ],
+    "faq": [
+      {
+        "q": "Should the travel fee be a separate line?",
+        "a": "Most templates show it separately, which makes it easy to waive or adjust by zone."
+      },
+      {
+        "q": "How do I handle add-ons?",
+        "a": "List each add-on with its own price so the client sees exactly what was added to the package."
+      },
+      {
+        "q": "What should I charge?",
+        "a": "Prices vary by region, vehicle and condition. The numbers in the template are examples only."
+      }
+    ],
+    "payment_terms": "Due on completion of service; deposit for bookings if you require one."
   }
 ]

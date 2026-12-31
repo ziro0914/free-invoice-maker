@@ -681,3 +681,12 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, professions mobile detailer / handyman, calculator ~Dec 31-Jan 1.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2026-12-31 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (1 comment, no new config info); config.json unchanged.
+- Research (handyman / mobile detailing invoicing): vendor pages agree minimum service call and materials are separate lines, detailing packages/add-ons/travel fee on separate lines; figures (markups, fees) come from single vendors, not used as market facts. Sources: https://invoicesonic.com/blog/how-to-invoice-handyman-work , https://invoicequickly.com/templates/handyman-invoice-template , https://www.zarla.com/guides/car-detailing-invoice-template , https://gloinvoice.com/invoice-template-for/mobile-detailers
+- Note: handyman profession already existed (backlog was stale), so shipped junk-removal instead.
+- Shipped: professions https://sendinvoicefree.com/invoice-template/junk-removal/ and https://sendinvoicefree.com/invoice-template/mobile-detailer/. Sample math: junk 280+2x35+45+60 -> 455; detailer 220+40+30+25 -> 315. Build+check pass (78 professions).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, calculator ~Jan 1-2, professions (gardener, tow truck, welder).
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
