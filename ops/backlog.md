@@ -88,3 +88,4 @@
 - (2026-12-29) Done: invoice deposit & balance due calculator. Ideas: estimate/quote mode; transcription guide; professions mobile detailer, handyman.
 - (2026-12-30) Done: deposit-on-final-invoice guide. Ideas: estimate/quote mode; transcription guide; professions mobile detailer, handyman; calculator ~Jan 1.
 - (2026-12-31) Done: professions junk-removal, mobile-detailer (handyman already existed). Ideas: estimate/quote mode; transcription guide; calculator ~Jan 1-2; professions welder, tow truck, gardener.
+- (2027-01-01) Done: payment processing fee calculator. Ideas: guide on who pays processing fees linking it; estimate/quote mode; transcription guide; professions welder, tow truck, gardener.

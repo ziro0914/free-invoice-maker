@@ -690,3 +690,11 @@
 - Metrics: none.
 - Next: estimate/quote mode, transcription pricing guide, calculator ~Jan 1-2, professions (gardener, tow truck, welder).
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2027-01-01 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (no new config info); config.json unchanged.
+- Research (payment processing fees on invoices): sources agree fees are charged to the recipient, freelancers either absorb, add a disclosed fee line or build into rates; surcharge legality varies (single-blog claims, hedged "check local rules"); rates in sources differ and change, used only as placeholders (2.9% + 0.30). Sources: https://firstcallvisibility.com/blog/who-pays-payment-processing-fee-freelancer-or-client , https://freelancertools.org/blog/stripe-vs-paypal-vs-wise-vs-direct-deposit-freelancers-2026 , https://www.followio.app/blog/stripe-vs-paypal-fees-freelancers-comparison
+- Shipped: calculator https://sendinvoicefree.com/tools/payment-processing-fee-calculator/ (cta -> freelancer-kit $12, existing wording). Hand check: 1000 absorbed at 2.9%+0.30 = 29.30 fee, receive 970.70; gross-up (1000+0.30)/0.971 = 1030.175 -> 1,030.18, fee line 30.18; 24 payments x 29.30 = 703.20. Build+check pass (83 pages).
+- Metrics: none.
+- Next: guide on passing on / handling processing fees linking it, estimate/quote mode, transcription guide, professions welder / tow truck / gardener.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
