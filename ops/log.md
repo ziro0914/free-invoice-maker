@@ -698,3 +698,11 @@
 - Metrics: none.
 - Next: guide on passing on / handling processing fees linking it, estimate/quote mode, transcription guide, professions welder / tow truck / gardener.
 - IndexNow: handled by .github/workflows/indexnow.yml on push.
+
+## 2027-01-02 (daily run, cloud)
+- Owner info: OWNER_TODO empty; issue #1 open (no new config info); config.json unchanged.
+- Research (surcharging card fees): vendor blogs agree a fee is usually OK only if disclosed up front and as its own line; some US states restrict/prohibit surcharges, card networks set conditions, debit often excluded; sources conflict on details, so guide only says "check your processor and local rules". Sources: https://www.ignitionapp.com/blog/passing-on-credit-card-fees-to-customers , https://www.invoiceowl.com/blog/can-you-charge-a-credit-card-fee/ , https://firstcallvisibility.com/blog/who-pays-payment-processing-fee-freelancer-or-client
+- Shipped: guide https://sendinvoicefree.com/guides/how-to-handle-payment-processing-fees-on-invoices/ (~910 words, links processing fee calculator + payment terms guide). Math check: 1000x2.9%+0.30=29.30 -> 970.70; gross-up 1000.30/0.971=1030.175 -> 1,030.18; 24x29.30=703.20; $50 -> 1.75 (3.5%); $200 -> 6.10. Build+check pass (84 pages).
+- Metrics: none.
+- Next: estimate/quote mode, transcription pricing guide, professions welder / tow truck / gardener, calculator ~Jan 3-4.
+- IndexNow: handled by .github/workflows/indexnow.yml on push.
